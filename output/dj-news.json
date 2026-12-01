@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:00:33.519Z",
+  "generatedAt": "2026-12-01T06:26:11.104Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,32 @@
     }
   ],
   "items": [
+    {
+      "id": "4bebec774e220cf8c2ad1d25839461ef95b730b7",
+      "title": "Cork's Dali nightclub to relocate next year",
+      "link": "https://mixmag.net/read/corks-dali-nightclub-relocate-next-year-news",
+      "published": "2026-11-30T16:45:00.000Z",
+      "publishedTs": 1796057100000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/dali-cork.png?fit=cover&quality=82&width=660&s=8dd_z7bAudm72rOSz5XMKxINQUSNsOLYN0gDJCUaeko",
+      "excerpt": "The DIY venue will move on to pastures new following a final party on January 3 Continue reading..."
+    },
+    {
+      "id": "9feb6d23bfe31955eb09dfb5aacfedfc7ea4095f",
+      "title": "Orba",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/ni-hil-orba/",
+      "published": "2026-11-30T15:57:33.000Z",
+      "publishedTs": 1796054253000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/ni-hil.jpg",
+      "excerpt": "Badira diskoak entzulea harrapatzeko premia dutenak, eta badira, ezarian, barrura sartzen direnak. Ni Hil-en “Orba” bigarren multzo horretan kokatzen da.... La entrada Orba se publicó primero en MondoSonoro ."
+    },
     {
       "id": "515b6f27eb2bc4f43b02d9492a1aa406a4a34726",
       "title": "Lucro Sucio, The Unfinished Business",
@@ -514,20 +540,6 @@
       "excerpt": "Eszenatoki gainean zaudenean eta disko berriaren aurkezpen biran murgilduta zaudenean, nahi duzun azken gauza frenatzea da. Are gutxiago, kolpe batez... La entrada Galduta nabil eta ez dakit se publicó primero en MondoSonoro ."
     },
     {
-      "id": "883e054bb7186f91093008c299636260807a123e",
-      "title": "Music For Empty Stadiums",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/or-music-for-empty-stadiums/",
-      "published": "2026-11-19T11:21:03.000Z",
-      "publishedTs": 1795087263000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/OR-Music-For-Empty-Stadiums.jpg",
-      "excerpt": "Catorce años después de “Fin” (12), uno de esos discos llamados a sobrevivir a las modas y a las estrecheces... La entrada Music For Empty Stadiums se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "b655f3a1a31790e6140759ed3eed8f49f6d8b485",
       "title": "Far out: Way Out West brings superstars and spectacle to Gothenburg",
       "link": "https://mixmag.net/feature/way-out-west-festival-gothenburg-sweden-the-xx-fcukers-gorillaz-moby",
@@ -608,7 +620,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Gallery1986_Tautvydas_Stukas25.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8sjwsqof-TJzRURNc0zN-n7do9LeuzHYpIUux-AJ560",
+      "image": "",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     },
     {
@@ -776,7 +788,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/juan-atkins-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=paSFTGvBNRnbE04FFh36sRaqJEQcPgaI0cSQzyXu1no",
+      "image": "",
       "excerpt": "The late techno originator seeded influence across the very breadth of dance music, inspiring DJs all over the globe. We ask 12 artists what Juan Atkins meant to them. Continue reading..."
     },
     {
@@ -1016,7 +1028,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_COVERMIX_MPH_WEB2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=eXuJLsdvN0NiH8Ix57D7yJK1PcR9lrNPwswT5yAyFYg",
+      "image": "",
       "excerpt": "MPH turned the Mixmag Lab into one of the sweatiest dancefloors we&#039;ve ever been on Continue reading..."
     },
     {
@@ -1028,7 +1040,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/OCTOBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=zpGRm4hhrnsMqf4PwkFFEhU_MngLTRYnTtPLV1Xd3aE",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -1114,18 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Juan-Atkins.png?fit=cover&quality=82&width=660&s=FCU-Lylb-1BLflk_cvYpWssV2DoFramQM69FOfm7Nvc",
       "excerpt": "The Detroit pioneer was discovered unresponsive in a hotel room ahead of a performance in Mexico City, his management has confirmed Continue reading..."
-    },
-    {
-      "id": "1dbb3ad8751ee7fd6a152fbbd164e0f2210ff914",
-      "title": "“Astronomical” amount of cocaine smuggled into UK in gouda cheese shipment",
-      "link": "https://mixmag.net/read/astronomical-amount-cocaine-smuggled-into-uk-gouda-cheese-chocolate-spreadshipment-news",
-      "published": "2026-11-01T12:00:00.000Z",
-      "publishedTs": 1793534400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/gouda-cheese.jpg?fit=cover&quality=82&width=660&s=lgNu6SRLhH2fOM-ebbUjK95jg__YnJgIfS0ebtH5lA0",
-      "excerpt": "Multiple tonnes of the drug was moved in shipments of chocolate spread, cheese and fish mince Continue reading..."
     }
   ]
 }
