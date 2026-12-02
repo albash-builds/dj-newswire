@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:26:11.104Z",
+  "generatedAt": "2026-12-02T03:58:54.176Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,106 @@
     }
   ],
   "items": [
+    {
+      "id": "914251cb9c2062448849623f5b62978dfe5aebed",
+      "title": "The Best Tracks Of The Year 2026 So Far",
+      "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
+      "published": "2026-12-02T00:30:00.000Z",
+      "publishedTs": 1796171400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
+      "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
+    },
+    {
+      "id": "c82d8273289a3961bf67a00b961b9b6ceaec2c1f",
+      "title": "New documentary explores the link between cocaine use and male suicide",
+      "link": "https://mixmag.net/read/new-documentary-explores-link-between-cocaine-use-and-suicides-news",
+      "published": "2026-12-01T15:51:00.000Z",
+      "publishedTs": 1796140260000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/cocaine_2026-12-01-151755_xtjt.jpg?fit=cover&quality=82&width=660&s=JsAkS3ENYRXMod9Eboso-TydDvc4RAYWWn7txHdPHgA",
+      "excerpt": "Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is thought to put users at greater risk of sudden cardiac arrest Continue reading..."
+    },
+    {
+      "id": "913722af51cb6c1d5fbe2a2593e70a3d0b0093bf",
+      "title": "“Time capsule” of posts from '00s grime and dubstep forum RWD unearthed",
+      "link": "https://mixmag.net/read/time-capsule-posts-2000s-grime-dubstep-forum-rwd-unearthed-news",
+      "published": "2026-12-01T15:30:00.000Z",
+      "publishedTs": 1796139000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/rwd-grime.jpg?fit=cover&quality=82&width=660&s=I435nGflrxfLsjTUqkfx-BTNX10OKmDWeoMsOfgzJpI",
+      "excerpt": "Over 176,000 posts shared on the forum between 2001 and 2009 have been restored and shared Continue reading..."
+    },
+    {
+      "id": "3432be3246f01885347639870053cc47e9e49bf9",
+      "title": "Vida/Muerte/Vida",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/mia-salazar-vida-muerte-vida/",
+      "published": "2026-12-01T15:17:47.000Z",
+      "publishedTs": 1796138267000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Mia-Salazar-Vida-Muerte-Vida.jpg",
+      "excerpt": "Erraríamos al pensar que “Vida/Muerte/Vida” es el bautismo discográfico de Mia Salazar, pese a ser, después de casi dos décadas... La entrada Vida/Muerte/Vida se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "23569a17d2ffcab1393d0fe426c891b003f964e9",
+      "title": "Algoriddim unveils new TrackSense technology as part of djay Pro 6",
+      "link": "https://mixmag.net/read/algoriddim-unveils-new-tracksense-technology-as-part-of-djay-pro-6-tech",
+      "published": "2026-12-01T15:00:00.000Z",
+      "publishedTs": 1796137200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/algo-riddim.png?fit=cover&quality=82&width=660&s=00H5082ax7kouLtrTw-GZwuSnMWYu-4iBO7nbuuQXRs",
+      "excerpt": "The technology allows users to anticipate mixes, rearrange songs live, and trigger loops and jumps Continue reading..."
+    },
+    {
+      "id": "e84bde0cbc7392096d255f9761f757a36cfb9fad",
+      "title": "Andy Burnham to fast-track anti-ticket touting legislation in the UK",
+      "link": "https://mixmag.net/read/andy-burnham-fast-track-uk-anti-ticket-touting-legislation-news",
+      "published": "2026-12-01T13:44:00.000Z",
+      "publishedTs": 1796132640000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/bence-szemerey.jpg?fit=cover&quality=82&width=660&s=ZgNb4W23FTarHwti1AsabG6TfTvz2tqM1chOPrO4wHs",
+      "excerpt": "The sale of gig tickets for higher than face value will be outlawed next year, with the bill set to be presented in front of Parliament before Christmas Continue reading..."
+    },
+    {
+      "id": "cdf1caa4d059d1a9ee1486ea5f3d1b0d76ab0b9b",
+      "title": "DJ workshops for aspiring deaf and hearing impaired artists to launch in 2027",
+      "link": "https://mixmag.net/read/dj-workshops-aspiring-deaf-hearing-impaired-artists-launch-2027-news",
+      "published": "2026-12-01T13:00:00.000Z",
+      "publishedTs": 1796130000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/deaf-dj-workshops.jpg?fit=cover&quality=82&width=660&s=dVsbSzO1WnNJpaqbc20wKSQ2T8q-pI7ft9xbTIMLqXo",
+      "excerpt": "Deaf Rave are hosting a series of sessions in London, starting in February Continue reading..."
+    },
+    {
+      "id": "2b6228a62e58f021b87595283d66b28044f0b228",
+      "title": "Gargot",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/gargot/",
+      "published": "2026-12-01T07:34:34.000Z",
+      "publishedTs": 1796110474000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/b1n0-Gargot.jpg",
+      "excerpt": "No nos engañemos. En los gargots, en los bocetos más marranos, ya se intuye la genialidad del artista. En la... La entrada Gargot se publicó primero en MondoSonoro ."
+    },
     {
       "id": "4bebec774e220cf8c2ad1d25839461ef95b730b7",
       "title": "Cork's Dali nightclub to relocate next year",
@@ -139,7 +239,7 @@
       "sourceName": "Mixmag",
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Tulum-site.png?fit=cover&quality=82&width=660&s=cqLZUz_wG45GZXxcZPBNR9lcyMTK3ZtTgZwPpMjRZBs",
-      "excerpt": "Located deep in the jungle surrounding the Mexican coastal city, the UX Arena will officially open on New Year&#039;s Eve Continue reading..."
+      "excerpt": "Located deep in the jungle surrounding the Mexican coastal town, the UX Arena will officially open on New Year&#039;s Eve Continue reading..."
     },
     {
       "id": "6f2a9812bd0a53c814f11bdc534c26702a7975f1",
@@ -476,20 +576,6 @@
       "excerpt": "Author Ed Jenkins traces the mid-&#039;90s rave origins of the sound through to its influence on modern-day artists Continue reading..."
     },
     {
-      "id": "de258bd5865c625a329995f5de04c80a60fc2379",
-      "title": "El detector de mentides",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/guillem-gisbert-el-detector-de-mentides/",
-      "published": "2026-11-20T15:35:50.000Z",
-      "publishedTs": 1795188950000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/Guillem-Gisbert-El-detector-de-mentides.jpg",
-      "excerpt": "Con el esfuerzo tecnológico, literario y filosófico que le hemos puesto al tema de la mentira, al final resultará que... La entrada El detector de mentides se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "0673943b57d79952ebc0684e0dd9797a1f794fd5",
       "title": "Berlin Atonal \"strongly condemns\" Kraftwerk venue following AI military event",
       "link": "https://mixmag.net/read/berlin-atonal-slams-kraftwerk-following-exhibition-for-ai-military-firm-news",
@@ -524,20 +610,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/The-AA-pic-sz.jpg?fit=cover&quality=82&width=660&s=za8WuxPIeXglQ2i1VWdG2Ac7Wzff4gVxWMXmTCGh2ts",
       "excerpt": "Tay Made, CSAY and Paul Stephan have created a new track, &#039;Clickbait&#039;, which encourages young drivers to &quot;click in&quot; Continue reading..."
-    },
-    {
-      "id": "88502e7bbda1da07f107dd28af4fffad7b232ba5",
-      "title": "Galduta nabil eta ez dakit",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/txopet-galduta-nabil-eta-ez-dakit/",
-      "published": "2026-11-19T12:56:51.000Z",
-      "publishedTs": 1795093011000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/Txopet.jpg",
-      "excerpt": "Eszenatoki gainean zaudenean eta disko berriaren aurkezpen biran murgilduta zaudenean, nahi duzun azken gauza frenatzea da. Are gutxiago, kolpe batez... La entrada Galduta nabil eta ez dakit se publicó primero en MondoSonoro ."
     },
     {
       "id": "b655f3a1a31790e6140759ed3eed8f49f6d8b485",
@@ -620,7 +692,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Gallery1986_Tautvydas_Stukas25.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8sjwsqof-TJzRURNc0zN-n7do9LeuzHYpIUux-AJ560",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     },
     {
@@ -788,7 +860,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/juan-atkins-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=paSFTGvBNRnbE04FFh36sRaqJEQcPgaI0cSQzyXu1no",
       "excerpt": "The late techno originator seeded influence across the very breadth of dance music, inspiring DJs all over the globe. We ask 12 artists what Juan Atkins meant to them. Continue reading..."
     },
     {
@@ -836,7 +908,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_JG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-VH38RIffebznZ5xFC21A5FOYGCyVzbxUrUAV3fF50Q",
+      "image": "",
       "excerpt": "The Montreal DJ and producer highlights the club obsessions that have informed his latest album &#039;jg&#039;, and speaks to Megan Townsend about post-COVID dancefloors, the Tiga DJ sets that rewired his brain, and the parallels between…"
     },
     {
@@ -980,7 +1052,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/OCTOBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8DW_GfobVZ7jqG4ouo1JcfI4166qp2-JWPrshzAmjag",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     },
     {
@@ -1016,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_MPH_WEB_02.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=W84q7shbwwtIg1DHmFu4gwbQvqlfrucy0DKwfJRRtrQ",
+      "image": "",
       "excerpt": "One of the biggest stars of the UKG and speed garage resurgence, MPH is about to release his most club-focused album yet, made on-the-move amid a relentless tour schedule. Between gigs, he spoke to Felicity Martin about conquering Americ…"
     },
     {
@@ -1030,18 +1102,6 @@
       "categories": [],
       "image": "",
       "excerpt": "MPH turned the Mixmag Lab into one of the sweatiest dancefloors we&#039;ve ever been on Continue reading..."
-    },
-    {
-      "id": "914251cb9c2062448849623f5b62978dfe5aebed",
-      "title": "The Best Tracks Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
-      "published": "2026-11-05T13:30:00.000Z",
-      "publishedTs": 1793885400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
       "id": "83a7a9ad8151b6925f309c136ca7f33c7b13be8a",
@@ -1066,66 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sadiq-powers-nightlife.jpg?fit=cover&quality=82&width=660&s=cL0raS-HaW6GOgfvnT3UQqlcCCiM-GhDzivVY6hHjVA",
       "excerpt": "The “historic” powers allow Khan to make direct decisions on licensing applications for the first time ever Continue reading..."
-    },
-    {
-      "id": "e91a403fe2543076eb7d3598da98207ad7605b88",
-      "title": "RIP Juan Atkins, the techno originator who changed the world",
-      "link": "https://mixmag.net/feature/rip-juan-atkins-detroit-techno-pioneer-legend-obituary-tribute",
-      "published": "2026-11-03T16:15:00.000Z",
-      "publishedTs": 1793722500000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Juan-Atkins-obituary-tribute-RIP.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=jzAjDUANby785LyMvneHrZ7Pf0PlmBKTaW5gooQAF9A",
-      "excerpt": "Juan Atkins was the pioneer whose foundational influence has inspired everyone. Not just an all-time titan of dance music, but of music full stop. Marcus Barnes pays tribute to the innovator who never stopped looking forwards Continue re…"
-    },
-    {
-      "id": "0b073139d7cba2ca2ed83712f6c75e9b11c15ccb",
-      "title": "MOTH Club saved from development plans after two years of uncertainty",
-      "link": "https://mixmag.net/read/moth-club-saved-from-development-plans-two-years-uncertainty-hackney-news",
-      "published": "2026-11-03T12:55:00.000Z",
-      "publishedTs": 1793710500000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/moth-club-credit-Carolina-Faruolo.jpg?fit=cover&quality=82&width=660&s=CtF_GTryZeT6DX4cF2JWA6Khd9dlYHTrdTgV3Choc9o",
-      "excerpt": "The East London venue thanked the 35,000 people who signed a petition to protect the space Continue reading..."
-    },
-    {
-      "id": "94360b3a0df0932d488e1467c1bc037035c3ee72",
-      "title": "Police arrest over 400 people following raid on Kuala Lumpur nightclub",
-      "link": "https://mixmag.net/read/police-arrest-over-400-people-following-raid-kuala-lumpur-nightclub-news",
-      "published": "2026-11-02T17:47:00.000Z",
-      "publishedTs": 1793641620000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/kuala-lumpur-night.jpg?fit=cover&quality=82&width=660&s=tKe8BflzQcynM5qKAgWlBiFT_D8pU-b7IjK4dQsG_zo",
-      "excerpt": "A police chief said that all detainees were taken for drug testing Continue reading..."
-    },
-    {
-      "id": "8e4f4200eeb519dc8d851c3eb01e459c3517d69c",
-      "title": "Man arrested following stabbing at London nightclub Studio 338",
-      "link": "https://mixmag.net/read/man-arrested-following-stabbing-london-nightclub-studio-338-news",
-      "published": "2026-11-02T12:12:00.000Z",
-      "publishedTs": 1793621520000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/studio-338-crowd.jpg?fit=cover&quality=82&width=660&s=zB_G9tv9lp9-W2fxzPDu1GHBgn-0HW-DMcYtJ4hphZI",
-      "excerpt": "The incident occurred during a Halloween event on Friday night Continue reading..."
-    },
-    {
-      "id": "b7e642d9f48892aecd4d0f32f4a9fdbf9c811e38",
-      "title": "Techno originator Juan Atkins has died aged 64",
-      "link": "https://mixmag.net/read/techno-originator-juan-atkins-has-died-aged-64-news",
-      "published": "2026-11-01T16:30:00.000Z",
-      "publishedTs": 1793550600000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Juan-Atkins.png?fit=cover&quality=82&width=660&s=FCU-Lylb-1BLflk_cvYpWssV2DoFramQM69FOfm7Nvc",
-      "excerpt": "The Detroit pioneer was discovered unresponsive in a hotel room ahead of a performance in Mexico City, his management has confirmed Continue reading..."
     }
   ]
 }
