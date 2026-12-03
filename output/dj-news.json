@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:58:54.176Z",
+  "generatedAt": "2026-12-03T03:38:17.392Z",
   "total": 90,
   "sources": [
     {
@@ -28,6 +28,92 @@
   ],
   "items": [
     {
+      "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
+      "title": "The Best Albums, EPs And Mixtapes Of The Year 2026 So Far",
+      "link": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
+      "published": "2026-12-03T00:30:00.000Z",
+      "publishedTs": 1796257800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Albums2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=T683JWUy6VyEq6EYVcQ4oenjgZglhL7WcXkYeyb6cAg",
+      "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
+    },
+    {
+      "id": "42cbf8b5bf7822e09e9f76ffd58a3bdaa5fcf8fc",
+      "title": "The Mix 133: DNGDNGDNG",
+      "link": "https://mixmag.net/feature/the-mix-133-dngdngdng-peru-vestigio-album-cumbia-experimental-club",
+      "published": "2026-12-02T17:25:00.000Z",
+      "publishedTs": 1796232300000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
+      "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
+    },
+    {
+      "id": "e05b05886943eddd59155b8c73b0342474026522",
+      "title": "CD inventor James T. Russel has died, aged 95",
+      "link": "https://mixmag.net/read/cd-inventor-james-t-russel-has-died-aged-95-news",
+      "published": "2026-12-02T16:35:00.000Z",
+      "publishedTs": 1796229300000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Screenshot-2026-12-02-at-15.33.51.png?fit=cover&quality=82&width=660&s=L2_31sirzM_9GG3Coaq6Z53W7gwXgxaTFwkBgWFz7Os",
+      "excerpt": "The US physicist&#039;s innovations in digital recording laid the groundwork for the development CDs, DVDs and BlueRay Continue reading..."
+    },
+    {
+      "id": "84534ba7cfb5668df61f78a8a680b6d501237798",
+      "title": "Overmono are behind some of Grand Theft Auto VI's biggest musical moments",
+      "link": "https://mixmag.net/feature/overmono-gta-vi-grand-theft-auto-pause-music-carly-rae-jepsen-leonida",
+      "published": "2026-12-02T14:30:00.000Z",
+      "publishedTs": 1796221800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
+      "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
+    },
+    {
+      "id": "2ad03940c9c91959edb8b19d1ef1c270a0d46174",
+      "title": "New documentary on Fyre Festival’s attempted return has landed",
+      "link": "https://mixmag.net/read/new-documentary-fyre-festival-2-attempted-fyre-2-return-landed-tubi-news",
+      "published": "2026-12-02T13:00:00.000Z",
+      "publishedTs": 1796216400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/mcfarland-fyre-2.jpg?fit=cover&quality=82&width=660&s=M_5Y5WQ2WNstfRY5vDoE0QieqzE4A38ou0ARj9sjrU0",
+      "excerpt": "FYRE 2 follows founder Billy McFarland after his release from prison, with “unprecedented access” to his behind-the-scenes plans Continue reading..."
+    },
+    {
+      "id": "926c5bf0018f9eac48c76431fb4b59ae2fa644ef",
+      "title": "Exhibition and auction of Kavinsky’s personal collection to open in 2027",
+      "link": "https://mixmag.net/read/exhibition-auction-kavinsky-personal-collection-open-february-2027-news",
+      "published": "2026-12-02T12:00:00.000Z",
+      "publishedTs": 1796212800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/kvinsky-collection.jpg?fit=cover&quality=82&width=660&s=1jqN1epohcihJn-oSS8FD_iEYiQkAbsdsWLo7OSY54A",
+      "excerpt": "The collection features platinum records, synths, film memorabilia, toys, vinyl and much more Continue reading..."
+    },
+    {
+      "id": "2dec4808b8619be60223ab257f7124e60c1043b2",
+      "title": "Madarikatu",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/barrrk-madarikatu/",
+      "published": "2026-12-02T07:23:54.000Z",
+      "publishedTs": 1796196234000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/barrrk.jpg",
+      "excerpt": "Año y pico atrás el joven cuarteto de Laudio BARRRK hacía su debut con “Walking about”, un EP, casi minilp,... La entrada Madarikatu se publicó primero en MondoSonoro ."
+    },
+    {
       "id": "914251cb9c2062448849623f5b62978dfe5aebed",
       "title": "The Best Tracks Of The Year 2026 So Far",
       "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
@@ -49,7 +135,7 @@
       "sourceName": "Mixmag",
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/cocaine_2026-12-01-151755_xtjt.jpg?fit=cover&quality=82&width=660&s=JsAkS3ENYRXMod9Eboso-TydDvc4RAYWWn7txHdPHgA",
-      "excerpt": "Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is thought to put users at greater risk of sudden cardiac arrest Continue reading..."
+      "excerpt": "Cocaethylene, which is created in the liver through combined use of alcohol and cocaine, is also thought to put users at greater risk of sudden cardiac arrest Continue reading..."
     },
     {
       "id": "913722af51cb6c1d5fbe2a2593e70a3d0b0093bf",
@@ -204,6 +290,20 @@
       ],
       "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/Kings-of-Leon-O-My-Beloved-Love-Tap.jpg",
       "excerpt": "Ahora que el country-rock, la americana alternativa y sus distintas derivaciones vuelven a ocupar un lugar privilegiado en el circuito... La entrada O My Beloved se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "2672d90de81b97e8928b6f9cae6e9e1e41d62999",
+      "title": "The Pain and The Power",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/pain-power-logan-lynn/",
+      "published": "2026-11-29T13:10:09.000Z",
+      "publishedTs": 1795957809000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/LoganLynnCD.jpg",
+      "excerpt": "Logan Lynn solo sabe escribir desde la introspección, desde dentro de la piel. Por ello, le hemos visto a lo... La entrada The Pain and The Power se publicó primero en MondoSonoro ."
     },
     {
       "id": "b85e4dfb8465d1cf9f9cc4c624d5e77d814dd96b",
@@ -452,20 +552,6 @@
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
-      "id": "367d28c4c3271e0cbedf0d846a7c19403849bc27",
-      "title": "Feedback",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/river-newt-feedback/",
-      "published": "2026-11-23T21:26:18.000Z",
-      "publishedTs": 1795469178000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/river-newt.jpg",
-      "excerpt": "River Newt son una joven banda de Pamplona, formada en 2020, con unas cuantas cosas ya publicadas y bastantes kilómetros... La entrada Feedback se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "527b8f0427e0c369d17f08f8a7e8b2a7c2b87044",
       "title": "Legendary Detroit DJ and producer Delano Smith has died",
       "link": "https://mixmag.net/read/legendary-detroit-dj-producer-delano-smith-rip-news",
@@ -512,20 +598,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Co-op.jpg?fit=cover&quality=82&width=660&s=0i3QmJWMYWS9sOlUvRYXEXZQGQLTErM19NHXHHNm2Ik",
       "excerpt": "Greater Manchester Police evacuated 12,000 attendees from Co-op Live in a &quot;a major incident&quot; on Sunday evening, though no major injuries were reported Continue reading..."
-    },
-    {
-      "id": "6ca843e818686252ac462f631cf80f4c004607e2",
-      "title": "Lo volvería a hacer",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/lo-volveria-a-hacer/",
-      "published": "2026-11-23T06:49:23.000Z",
-      "publishedTs": 1795416563000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/SeanFrutosCDWEB.jpg",
-      "excerpt": "Lanzar un álbum en solitario después de más de dos décadas formando parte de un proyecto tan consolidado en la... La entrada Lo volvería a hacer se publicó primero en MondoSonoro ."
     },
     {
       "id": "be403533d9866181324cf305cecdc5e2e6a67d08",
@@ -752,7 +824,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DDJ-FLX2_Lifestyle-image-14_HR_6314x4212.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=E4-IdO0H_Xa_3Q1tz-nZbW5qrXOGQ-90YgcrupKsdUE",
+      "image": "",
       "excerpt": "In our recent poll, 66% of you said that you had someone on the decks at your last house party – here&#039;s why AlphaTheta&#039;s compact DJ controller will make it even easier to get the crowd dancing on home turf Continue reading..."
     },
     {
@@ -908,7 +980,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_JG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-VH38RIffebznZ5xFC21A5FOYGCyVzbxUrUAV3fF50Q",
       "excerpt": "The Montreal DJ and producer highlights the club obsessions that have informed his latest album &#039;jg&#039;, and speaks to Megan Townsend about post-COVID dancefloors, the Tiga DJ sets that rewired his brain, and the parallels between…"
     },
     {
@@ -944,7 +1016,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ironworks-lead_2026-11-10-110340_erfr.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=sv4TBLn_4TDOLUo0nsC4mvgaWymILvT6c8WVrz5nGIw",
+      "image": "",
       "excerpt": "Since opening its doors last month, the riverside warehouse space has welcomed global stars including Charlotte de Witte, Jamie Jones and Eric Prydz. Here’s what went down at the first run of shows Continue reading..."
     },
     {
@@ -1052,80 +1124,8 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/OCTOBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8DW_GfobVZ7jqG4ouo1JcfI4166qp2-JWPrshzAmjag",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
-    },
-    {
-      "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
-      "title": "The Best Albums, EPs And Mixtapes Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
-      "published": "2026-11-06T15:30:00.000Z",
-      "publishedTs": 1793979000000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
-    },
-    {
-      "id": "ef261ec14f9da01175471ca922f4b2a1f4ab4f50",
-      "title": "Jeff Mills on Juan Atkins: “His legacy is not something that can be fully measured”",
-      "link": "https://mixmag.net/read/jeff-mills-juan-atkins-legacy-not-fully-measured-news",
-      "published": "2026-11-06T14:18:00.000Z",
-      "publishedTs": 1793974680000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/jeff-mills-pr.jpg?fit=cover&quality=82&width=660&s=FPw6nxlmLKKH5mnjn-4_Bb2hlfzqK0syA-DeC-Nto-o",
-      "excerpt": "Mills spoke on the legacy of his friend and fellow artist, who passed away last week Continue reading..."
-    },
-    {
-      "id": "d3256d7f5bf24190e14cc4c96a10e4c71c9b614a",
-      "title": "MPH is going full throttle to the dancefloor",
-      "link": "https://mixmag.net/feature/mph-cover-feature-interview-uk-garage-here-forever",
-      "published": "2026-11-05T18:46:00.000Z",
-      "publishedTs": 1793904360000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "One of the biggest stars of the UKG and speed garage resurgence, MPH is about to release his most club-focused album yet, made on-the-move amid a relentless tour schedule. Between gigs, he spoke to Felicity Martin about conquering Americ…"
-    },
-    {
-      "id": "900c18f1a769eb8275fe119b117aac85e780564f",
-      "title": "The Cover Mix: MPH",
-      "link": "https://mixmag.net/feature/mph-mixmag-lab-dj-cover-mix-garage",
-      "published": "2026-11-05T18:45:00.000Z",
-      "publishedTs": 1793904300000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "MPH turned the Mixmag Lab into one of the sweatiest dancefloors we&#039;ve ever been on Continue reading..."
-    },
-    {
-      "id": "83a7a9ad8151b6925f309c136ca7f33c7b13be8a",
-      "title": "Copenhagen station Drift Radio raising funds for equipment following robbery",
-      "link": "https://mixmag.net/read/copenhagen-station-drift-radio-raising-funds-equipment-following-robbery-news",
-      "published": "2026-11-04T14:53:00.000Z",
-      "publishedTs": 1793803980000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drift-radio.jpg?fit=cover&quality=82&width=660&s=hjmz2FaIkAiRs_vwei1sCXg06ZiY7yUlLEEWC32rVJw",
-      "excerpt": "More than £10,000 worth of equipment was stolen from the Mimersgade radio station Continue reading..."
-    },
-    {
-      "id": "4dd9ae7e63c0e6e002d3c9904ef43798acb6835e",
-      "title": "London Mayor Sadiq Khan gains licensing powers for music venues and festivals",
-      "link": "https://mixmag.net/read/london-mayor-sadiq-khan-gains-licensing-powers-music-venues-festivals-news",
-      "published": "2026-11-04T12:03:00.000Z",
-      "publishedTs": 1793793780000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sadiq-powers-nightlife.jpg?fit=cover&quality=82&width=660&s=cL0raS-HaW6GOgfvnT3UQqlcCCiM-GhDzivVY6hHjVA",
-      "excerpt": "The “historic” powers allow Khan to make direct decisions on licensing applications for the first time ever Continue reading..."
     }
   ]
 }
