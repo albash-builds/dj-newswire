@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:58:35.594Z",
+  "generatedAt": "2026-12-04T13:59:12.034Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,58 @@
     }
   ],
   "items": [
+    {
+      "id": "ef85d89f8c4602ba2fbc09b045d1610e67209e30",
+      "title": "Todo lo malo es cierto",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/la-linea-roja-todo-lo-malo-es-cierto/",
+      "published": "2026-12-04T13:22:43.000Z",
+      "publishedTs": 1796390563000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/linea-roja.jpg",
+      "excerpt": "El debut de La Línea Roja llega con título desconcertante pero sugerente: “Todo lo malo es cierto”. Dentro, once canciones... La entrada Todo lo malo es cierto se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "f7069cfadc6e32ab874f2ed414d8d50a976c38c5",
+      "title": "Fort X Festival to take over Slovenian castle for debut edition",
+      "link": "https://mixmag.net/read/fort-x-festival-to-take-over-slovenian-castle-for-debut-edition-news",
+      "published": "2026-12-04T13:00:00.000Z",
+      "publishedTs": 1796389200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/fort-x.png?fit=cover&quality=82&width=660&s=BWnANbn3z2vJds9iF3RLlKnU055YEFRw2TXtPIi0ZHM",
+      "excerpt": "HAAi, Âme, Ben UFO, Chloé Caillet and DESIREE are set to perform at the festival&#039;s inagural edition next September Continue reading..."
+    },
+    {
+      "id": "6915915327b66828da1be7b6753be89e4266d25a",
+      "title": "Burial returns to Hyperdub with surprise double-single",
+      "link": "https://mixmag.net/read/burial-surprise-releases-two-new-tracks-hyperdub-news",
+      "published": "2026-12-04T11:30:00.000Z",
+      "publishedTs": 1796383800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Burial_240725_142351.jpg?fit=cover&quality=82&width=660&s=KY5posWEG2nnMXImEWOHJW8RLX1j-L9eKBZtcTfMkwk",
+      "excerpt": "‘Shy Occult&#039; and &#039;Laters&#039; are out now, with a vinyl release scheduled for March Continue reading..."
+    },
+    {
+      "id": "e69b30c7cdbbf791a859eff8521fdc1a5c390b25",
+      "title": "SWALLOW!",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/swallow/",
+      "published": "2026-12-04T09:38:34.000Z",
+      "publishedTs": 1796377114000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/ShyGirlCD.jpg",
+      "excerpt": "Visceral, pasional y tremendamente vulnerable. “SWALLOW!” es un discurso frontal sobre el amor incontrolable. Sobre el proceso de adaptación que... La entrada SWALLOW! se publicó primero en MondoSonoro ."
+    },
     {
       "id": "cfe07f73f843d1a7dd8aacd919f8c4f65456a01c",
       "title": "New online platform to offer support and resources for independent UK artists",
@@ -392,20 +444,6 @@
       "excerpt": "Ahora que el country-rock, la americana alternativa y sus distintas derivaciones vuelven a ocupar un lugar privilegiado en el circuito... La entrada O My Beloved se publicó primero en MondoSonoro ."
     },
     {
-      "id": "2672d90de81b97e8928b6f9cae6e9e1e41d62999",
-      "title": "The Pain and The Power",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/pain-power-logan-lynn/",
-      "published": "2026-11-29T13:10:09.000Z",
-      "publishedTs": 1795957809000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/LoganLynnCD.jpg",
-      "excerpt": "Logan Lynn solo sabe escribir desde la introspección, desde dentro de la piel. Por ello, le hemos visto a lo... La entrada The Pain and The Power se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "b85e4dfb8465d1cf9f9cc4c624d5e77d814dd96b",
       "title": "New music on our radar this week: Ninajirachi, DJ Manny, Ogazón",
       "link": "https://mixmag.net/read/new-music-on-our-radar-this-week-ninajirachi-dj-manny-ogazon-news",
@@ -488,20 +526,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/atno-buda.jpg?fit=cover&quality=82&width=660&s=TUN4Emqk9FSPDsE3igX-Y_RkfZ7mWIXhO3glhx93xgU",
       "excerpt": "The community music and arts venue has cited financial pressure behind the decision to shutter Continue reading..."
-    },
-    {
-      "id": "5fa11212d122d7502831c740a63978fac32d8de9",
-      "title": "Nada va a volver a ser igual",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/the-flying-rebollos-nada-va-a-volver-a-ser-igual/",
-      "published": "2026-11-26T13:21:22.000Z",
-      "publishedTs": 1795699282000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/the-flying-rebollos.jpg",
-      "excerpt": "En 1997, olía a pasta, y, en 2026, a caucho quemado. Es el aroma que dejan los neumáticos ardiendo en... La entrada Nada va a volver a ser igual se publicó primero en MondoSonoro ."
     },
     {
       "id": "da07387f989d7bf569664ac79b710913ec084fc3",
@@ -1102,30 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Daddy-Yankee.jpg?fit=cover&quality=82&width=660&s=ct621txVJsqOtwxpN8ipBNVIg6Kv_1j2i4rPj7h0yDc",
       "excerpt": "The Puerto Rican reggaeton legend will be joined by fellow headliners SZA, Dua Lipa and Tame Impala at the Californian festival across two weekends next April Continue reading..."
-    },
-    {
-      "id": "b6e4bbb03676a1636d10cda4b3f63afbfd4bc5bc",
-      "title": "Grimes to make film debut in “first-ever” AI-generated movie in cinemas",
-      "link": "https://mixmag.net/read/grimes-make-film-debut-first-ever-ai-generated-movie-cinemas-news",
-      "published": "2026-11-11T12:00:00.000Z",
-      "publishedTs": 1794398400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/grimes-film.jpg?fit=cover&quality=82&width=660&s=XQEx0WUkqsMkIcdRkU8FdKwcF28ZDizxpjqlBDLr3kI",
-      "excerpt": "The Canadian musician voices a lookalike aristocratic character in Gods Don’t Give Gifts Continue reading..."
-    },
-    {
-      "id": "af24cbf2491f4314ec94cb923e047a33d325236f",
-      "title": "Carl Cox has been awarded an OBE",
-      "link": "https://mixmag.net/read/carl-cox-has-been-awarded-an-obe-news",
-      "published": "2026-11-10T17:56:00.000Z",
-      "publishedTs": 1794333360000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/carl-cox-obe.jpg?fit=cover&quality=82&width=660&s=EO1thDmExLHxHBkO0CPfLM-k2zWpg94w4zWzWrA2o7U",
-      "excerpt": "He picked up the prestigious honour at Windsor Castle for his outstanding contribution to music Continue reading..."
     }
   ]
 }
