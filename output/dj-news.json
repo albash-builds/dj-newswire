@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:38:17.392Z",
+  "generatedAt": "2026-12-04T04:58:35.594Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,106 @@
     }
   ],
   "items": [
+    {
+      "id": "cfe07f73f843d1a7dd8aacd919f8c4f65456a01c",
+      "title": "New online platform to offer support and resources for independent UK artists",
+      "link": "https://mixmag.net/read/new-platform-provide-support-resources-independent-artists-off-label-news",
+      "published": "2026-12-03T15:00:00.000Z",
+      "publishedTs": 1796310000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Off-label.jpg?fit=cover&quality=82&width=660&s=27zZqD0ufbxLpOLOvfqmpSZMaxzemuqzwLa7uf08VwM",
+      "excerpt": "OFF LABEL is free-to-use, with the hopes of giving &quot;writers, performers, producers and everyone in between&quot; help with manoeuvring the music industry Continue reading..."
+    },
+    {
+      "id": "c6cadc4579635240069213147e4bc039bc4ec5a6",
+      "title": "The Best DJ Mixes Of The Year 2026 So Far",
+      "link": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
+      "published": "2026-12-03T15:00:00.000Z",
+      "publishedTs": 1796310000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=a1eaqn4ZTFbHXk-4kBnINyJKv9k63NOKimJZNLh1cVg",
+      "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
+    },
+    {
+      "id": "d0de12984c90aa72a583a7307387f50d41d83fc9",
+      "title": "Mixmag's 2026 gift guide for dance music lovers",
+      "link": "https://mixmag.net/feature/mixmags-2026-gift-guide-for-dance-music-lovers",
+      "published": "2026-12-03T14:44:00.000Z",
+      "publishedTs": 1796309040000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
+      "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
+    },
+    {
+      "id": "f3269265b8067a41d8fac6d04a4e2afb8f3da9e2",
+      "title": "'GTA VI: The Album' becomes first game soundtrack to top US Billboard chart",
+      "link": "https://mixmag.net/read/gta-vi-the-album-becomes-first-game-soundtrack-top-us-billboard-chart-news",
+      "published": "2026-12-03T13:38:00.000Z",
+      "publishedTs": 1796305080000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Rockstar-games.jpg?fit=cover&quality=82&width=660&s=a0VnOtpMB0gvCaq8ExWU6717XKB71fOtnCJd9lkkSws",
+      "excerpt": "Debuting at #1 this week, the accompaniment to Rockstar Games&#039; huge open-world game has reportedly amassed the equivalent of 165,000 album sales since its release last month Continue reading..."
+    },
+    {
+      "id": "a8a86feeea0aaaa4de9020345ffb81b2c1586c02",
+      "title": "Ukrainian DJ programme launches new courses for war-affected aspiring artists",
+      "link": "https://mixmag.net/read/ukrainian-dj-programme-enterdj-launches-new-courses-for-aspiring-artists-news",
+      "published": "2026-12-03T13:00:00.000Z",
+      "publishedTs": 1796302800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/dj-ukraine.jpg?fit=cover&quality=82&width=660&s=Z2esWMcHWcvinItoJtU3lmUH9rqy_UJ0SiPwO8_o5HI",
+      "excerpt": "The programme aims to connect veterans and people affected by war with the music industry Continue reading..."
+    },
+    {
+      "id": "a5e53ec752c9c7859c8d3ac0ffdcc430593cf2fb",
+      "title": "“It weighs heavily on us”: Brussels’ Horst Club cancels forthcoming events",
+      "link": "https://mixmag.net/read/weighs-heavily-brussels-horst-club-cancels-forthcoming-events-police-news",
+      "published": "2026-12-03T12:00:00.000Z",
+      "publishedTs": 1796299200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/horst-club-cancelled.jpg?fit=cover&quality=82&width=660&s=zhasaCaVDihy424acR6b8Lnlld3HWIiNTbYSqWKpTkM",
+      "excerpt": "The decision comes following police intervention at a recent event left attendees “frightened, hurt and humiliated”, according to Horst Continue reading..."
+    },
+    {
+      "id": "377684edea87ec3858bffc84debbaa63b52730e4",
+      "title": "Robar de recuerdo",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/caballo-prieto-azabache-robar-de-recuerdo/",
+      "published": "2026-12-03T07:37:06.000Z",
+      "publishedTs": 1796283426000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/caballo-prieto-azabache-Robar-de-recuerdo.jpg",
+      "excerpt": "Un equilibrio interesante, valioso y, por momentos, incluso hipnótico cruza y balancea la totalidad del que es segundo álbum de... La entrada Robar de recuerdo se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "9733d42b1af24f38d34940eeb896ebeabde1cff3",
+      "title": "Crítica de \"Live at Harpa Hall, Reykjavik\", el nuevo directo de Björk",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/bjork-orkestral-with-the-hamrahlio-choir/",
+      "published": "2026-12-03T07:06:05.000Z",
+      "publishedTs": 1796281565000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/bjork-album-slide.jpg",
+      "excerpt": "El Harpa Hall de Reikiavik secunda la ciudad desde el margen oceánico Suroeste. Un espacio de magia arquitectónica, representante del... La entrada Crítica de &quot;Live at Harpa Hall, Reykjavik&quot;, el nuevo directo de Björk se public…"
+    },
     {
       "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
       "title": "The Best Albums, EPs And Mixtapes Of The Year 2026 So Far",
@@ -488,20 +588,6 @@
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
-      "id": "550698f380aee53a044cb73065187232e77453ec",
-      "title": "Alamo",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/jake-bugg-alamo/",
-      "published": "2026-11-24T16:53:39.000Z",
-      "publishedTs": 1795539219000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/Jake-Bugg-Alamo.jpg",
-      "excerpt": "Jake Bugg se convirtió en el nuevo niño bonito de la prensa británica tras ver publicado, allá por 2012 y... La entrada Alamo se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "1014bd587744df15535f31b458d09f58599be69d",
       "title": "Grand Theft Auto VI features a posthumous track from D'Angelo",
       "link": "https://mixmag.net/read/posthumous-dangelo-track-featured-grand-theft-auto-vi-gta-news",
@@ -512,20 +598,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/D-angelo-111.jpg?fit=cover&quality=82&width=660&s=ZCsIq31Sa7uOSctFJgEfOPWMsHLxBfkvoF6kj5UCMrA",
       "excerpt": "&#039;Kamikazi&#039;, a collaboration with Brooklyn musician Terry Slingbaum, features on Gilles Peterson&#039;s in-game radio station Worldwide FM Continue reading..."
-    },
-    {
-      "id": "a0101c6413ff33fd988c567c467ffe18fb1f7647",
-      "title": "You made me / skin on linen",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/piss-you-made-me-skin-on-linen/",
-      "published": "2026-11-24T13:28:19.000Z",
-      "publishedTs": 1795526899000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/Piss-you-made-me.jpg",
-      "excerpt": "PISS surgieron alrededor de 2023-2024 en Vancouver (Canadá). Sus cuatro integrantes —Taylor (voz), Tyler \"Wu\" (guitarra), Gavin (bajo) y Garreth... La entrada You made me / skin on linen se publicó primero en MondoSonoro ."
     },
     {
       "id": "48c245cdc399e51d3d281c0bb53cf8c19544c02d",
@@ -824,7 +896,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DDJ-FLX2_Lifestyle-image-14_HR_6314x4212.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=E4-IdO0H_Xa_3Q1tz-nZbW5qrXOGQ-90YgcrupKsdUE",
       "excerpt": "In our recent poll, 66% of you said that you had someone on the decks at your last house party – here&#039;s why AlphaTheta&#039;s compact DJ controller will make it even easier to get the crowd dancing on home turf Continue reading..."
     },
     {
@@ -1016,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ironworks-lead_2026-11-10-110340_erfr.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=sv4TBLn_4TDOLUo0nsC4mvgaWymILvT6c8WVrz5nGIw",
       "excerpt": "Since opening its doors last month, the riverside warehouse space has welcomed global stars including Charlotte de Witte, Jamie Jones and Eric Prydz. Here’s what went down at the first run of shows Continue reading..."
     },
     {
@@ -1054,78 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/carl-cox-obe.jpg?fit=cover&quality=82&width=660&s=EO1thDmExLHxHBkO0CPfLM-k2zWpg94w4zWzWrA2o7U",
       "excerpt": "He picked up the prestigious honour at Windsor Castle for his outstanding contribution to music Continue reading..."
-    },
-    {
-      "id": "502dbac15636002a7e43cacef41bd96172780491",
-      "title": "AlphaTheta unveils new four-channel mixer, DJM-A7",
-      "link": "https://mixmag.net/read/alphatheta-unveils-new-four-channel-mixer-djm-a7-news",
-      "published": "2026-11-10T16:56:00.000Z",
-      "publishedTs": 1794329760000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/djm-a7-alphatheta.jpg?fit=cover&quality=82&width=660&s=y4ITunHRA0HIsC_tPOlHFholMv4G6-WQ_hy3TRn6eTE",
-      "excerpt": "The mixer is designed for “a wide range of venues and environments”, the music tech giant says Continue reading..."
-    },
-    {
-      "id": "8f14f0be5499d205f55e2249b67a9eed93f0fd5a",
-      "title": "“I’m gutted”: Hannah Laing announces cancellation of doof in the Park 2027",
-      "link": "https://mixmag.net/read/hannah-laing-announces-cancellation-doof-in-the-park-2027-news",
-      "published": "2026-11-10T15:16:00.000Z",
-      "publishedTs": 1794323760000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/hannah-laing-doof.jpg?fit=cover&quality=82&width=660&s=DKX8NsRtn6HI2Gx7SggpAJV6FId6-613FrrupPzE_cw",
-      "excerpt": "Laing said that “behind the scenes” issues are to blame for the Dundee festival’s cancellation next year Continue reading..."
-    },
-    {
-      "id": "e3d064f2f6dc09daf1d023e2ccbf8733d6f78282",
-      "title": "The Loop to launch first-ever drug checking services in Birmingham",
-      "link": "https://mixmag.net/read/the-loop-launch-first-ever-drug-checking-services-birmingham-news",
-      "published": "2026-11-09T15:16:00.000Z",
-      "publishedTs": 1794237360000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drrug-testing-birmingham.jpg?fit=cover&quality=82&width=660&s=8_2SzY-PWMbgHTxUFZimqyNuFDFkKGsAcuFdSugGBOM",
-      "excerpt": "The free services will operate fortnightly from locations in Digbeth and the city centre Continue reading..."
-    },
-    {
-      "id": "30b6f1848043583d73a999182af96670f05f953b",
-      "title": "Bristol bridge collapse could be linked to loud music, says councillor",
-      "link": "https://mixmag.net/read/bristol-bridge-collapse-linked-loud-music-says-councillor-news",
-      "published": "2026-11-09T13:22:00.000Z",
-      "publishedTs": 1794230520000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/peros-bridge-bristol.jpg?fit=cover&quality=82&width=660&s=2UklVpGjhVqHfB8m9sF3nyJaErw27MHi6MdW-OFLx94",
-      "excerpt": "Music being played through speakers on the shore could be to blame, a Lib Dems councillor claims Continue reading..."
-    },
-    {
-      "id": "d1d1ce5278f17883f7d4539a7165a07f91b3c5eb",
-      "title": "Miami's Club Space to transform into GTA VI nightclub for game's launch",
-      "link": "https://mixmag.net/read/miami-club-space-transform-gta-vi-nightclub-games-launch-news",
-      "published": "2026-11-09T11:43:00.000Z",
-      "publishedTs": 1794224580000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Club-Space-Miami.jpg?fit=cover&quality=82&width=660&s=L3tN0dsVYl4p43J1U-xFXVpa1B_irQiETwB3DrrIKRg",
-      "excerpt": "The venue will host three parties in collaboration with CircoLoco, inspired by the fictional Vice City nightspot The Vault Continue reading..."
-    },
-    {
-      "id": "c6cadc4579635240069213147e4bc039bc4ec5a6",
-      "title": "The Best DJ Mixes Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
-      "published": "2026-11-06T16:55:00.000Z",
-      "publishedTs": 1793984100000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/OCTOBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8DW_GfobVZ7jqG4ouo1JcfI4166qp2-JWPrshzAmjag",
-      "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     }
   ]
 }
