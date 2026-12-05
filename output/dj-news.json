@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:56:47.697Z",
+  "generatedAt": "2026-12-05T21:10:36.470Z",
   "total": 90,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
+      "error": "fetch failed"
     }
   ],
   "items": [
@@ -236,7 +236,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
+      "image": "",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -512,7 +512,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/hi-ibiza-2026.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=gG0I-xRoFCxzlpQzqGOLDVOscOCV2WTMie3WSLhe4dw",
+      "image": "",
       "excerpt": "An analysis of more than 375 club nights between May and October reveals that these are the most-spun tunes at some of the White Isle’s beloved clubs Continue reading..."
     },
     {
@@ -560,7 +560,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
+      "image": "",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -620,7 +620,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -740,7 +740,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
+      "image": "",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -800,7 +800,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
+      "image": "",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     },
     {
@@ -812,7 +812,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_mc22.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDJnt0okeLLwKrnwZYWgkzUOGSKbKcIxDDrU4ag5r8M",
+      "image": "",
       "excerpt": "The Austrian artist shares a free-flowing mix that feels like levitating in a digital breeze for listeners, and speaks to Martyn Pepperell about the “magic” of discovering DAWs, surviving the LA songwriting system, and creating formative…"
     },
     {
@@ -860,7 +860,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/iceland-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=xLeAD1JEZSiVXN_OJHKlPWsq9PXe2U3dXLekb6gOdb4",
+      "image": "",
       "excerpt": "The gentrification that has followed tourism in Iceland is pushing music venues out. In a country where few nightlife spaces exist, we visited the annual showcase festival Iceland Airwaves to find out how its music scenes are thriving de…"
     },
     {
@@ -872,7 +872,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Gallery1986_Tautvydas_Stukas25.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8sjwsqof-TJzRURNc0zN-n7do9LeuzHYpIUux-AJ560",
+      "image": "",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     },
     {
@@ -884,7 +884,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Rossi-testbed-000.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=7_Ys-yA3k_WD3zGVUawWhoVuwJz4sMqiENZnB4cbHCg",
+      "image": "",
       "excerpt": "The warehouse venue, which relaunched in October following renovations, has shared details of an exciting plethora of acts coming up throughout the remainder of 2026 and into 2027 Continue reading..."
     },
     {
@@ -932,7 +932,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DDJ-FLX2_Lifestyle-image-14_HR_6314x4212.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=E4-IdO0H_Xa_3Q1tz-nZbW5qrXOGQ-90YgcrupKsdUE",
+      "image": "",
       "excerpt": "In our recent poll, 66% of you said that you had someone on the decks at your last house party – here&#039;s why AlphaTheta&#039;s compact DJ controller will make it even easier to get the crowd dancing on home turf Continue reading..."
     },
     {
@@ -1088,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_JG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-VH38RIffebznZ5xFC21A5FOYGCyVzbxUrUAV3fF50Q",
+      "image": "",
       "excerpt": "The Montreal DJ and producer highlights the club obsessions that have informed his latest album &#039;jg&#039;, and speaks to Megan Townsend about post-COVID dancefloors, the Tiga DJ sets that rewired his brain, and the parallels between…"
     },
     {
@@ -1124,7 +1124,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ironworks-lead_2026-11-10-110340_erfr.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=sv4TBLn_4TDOLUo0nsC4mvgaWymILvT6c8WVrz5nGIw",
+      "image": "",
       "excerpt": "Since opening its doors last month, the riverside warehouse space has welcomed global stars including Charlotte de Witte, Jamie Jones and Eric Prydz. Here’s what went down at the first run of shows Continue reading..."
     }
   ]
