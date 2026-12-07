@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T01:44:32.993Z",
+  "generatedAt": "2026-12-07T11:00:08.312Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,34 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "Unexpected close tag\nLine: 0\nColumn: 173\nChar: >"
+      "error": "fetch failed"
     }
   ],
   "items": [
+    {
+      "id": "885640ca46562a5c82797ef1e8d4af81237bfba9",
+      "title": "New music on our radar this week: VTSS, Tim Reaper, Malix",
+      "link": "https://mixmag.net/read/new-music-on-our-radar-this-week-10-news",
+      "published": "2026-12-06T10:00:00.000Z",
+      "publishedTs": 1796551200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/pic-round-ups-1111.png?fit=cover&quality=82&width=660&s=6FkwgfmN2XQq1vRZ9r8i-nhWrbfdePfGOm8bLqTs4-8",
+      "excerpt": "All the biggest releases on our radar Continue reading..."
+    },
+    {
+      "id": "b09918ae8d6033da5001ff208d1904de7deb3217",
+      "title": "Festival line-ups you might have missed: Skyline, Dekmantel, All Together Now",
+      "link": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-9-news",
+      "published": "2026-12-05T10:00:00.000Z",
+      "publishedTs": 1796464800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/dekmantel_250425_160209.jpg?fit=cover&quality=82&width=660&s=D9ekTgIqOyy2aSsMBr4zeIei1GYhSYEWx8ikVRbzDCk",
+      "excerpt": "Rounding up festival news from across the dance and electronic world Continue reading..."
+    },
     {
       "id": "d62382ba80de3b264dbb7c157aa02a7d8d1390a5",
       "title": "15 key Infinite Machine releases selected by WOLF",
@@ -179,7 +203,7 @@
     },
     {
       "id": "9733d42b1af24f38d34940eeb896ebeabde1cff3",
-      "title": "Crítica de \"Live at Harpa Hall, Reykjavik\", el nuevo directo de Björk",
+      "title": "Live at Harpa Hall, Reykjavik",
       "link": "https://www.mondosonoro.com/criticas/discos-musica/bjork-orkestral-with-the-hamrahlio-choir/",
       "published": "2026-12-03T07:06:05.000Z",
       "publishedTs": 1796281565000,
@@ -189,7 +213,7 @@
         "Discos"
       ],
       "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/bjork-album-slide.jpg",
-      "excerpt": "El Harpa Hall de Reikiavik secunda la ciudad desde el margen oceánico Suroeste. Un espacio de magia arquitectónica, representante del... La entrada Crítica de &quot;Live at Harpa Hall, Reykjavik&quot;, el nuevo directo de Björk se public…"
+      "excerpt": "El Harpa Hall de Reikiavik secunda la ciudad desde el margen oceánico Suroeste. Un espacio de magia arquitectónica, representante del... La entrada Live at Harpa Hall, Reykjavik se publicó primero en MondoSonoro ."
     },
     {
       "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
@@ -1040,7 +1064,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/juan-atkins-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=paSFTGvBNRnbE04FFh36sRaqJEQcPgaI0cSQzyXu1no",
+      "image": "",
       "excerpt": "The late techno originator seeded influence across the very breadth of dance music, inspiring DJs all over the globe. We ask 12 artists what Juan Atkins meant to them. Continue reading..."
     },
     {
@@ -1102,30 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/fundraiser-vision-loss.jpg?fit=cover&quality=82&width=660&s=EvoJrEUaEATbs3Jd7vePZGUiQlRloWt2VvzwenQ_5F8",
       "excerpt": "The Ohio artist has suffered a “significant decline” in his vision over the last six months Continue reading..."
-    },
-    {
-      "id": "85ecb47d262be8cda6f78e20e161170c656d3da9",
-      "title": "Hackney police lose bid to prevent pop-up rave from viral black cab duo",
-      "link": "https://mixmag.net/read/hackney-police-lose-bid-to-prevent-pop-up-rave-from-viral-black-cab-duo-news",
-      "published": "2026-11-11T16:00:00.000Z",
-      "publishedTs": 1794412800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Boys-in-a-taxi.jpg?fit=cover&quality=82&width=660&s=LTcG0RmK5KQq5sAoI6TO4ee5lh71YZAlzgpKPbD851Y",
-      "excerpt": "Several clips of Met police officers accosting Boys In A Taxi have already appeared on social media Continue reading..."
-    },
-    {
-      "id": "25105b5e40415580cc09fe0d4a3cc9197c9d818f",
-      "title": "Inside Ironworks, the new industrial dance music fortress overlooking London",
-      "link": "https://mixmag.net/feature/inside-ironworks-new-industrial-dance-music-fortress-overlooking-london",
-      "published": "2026-11-11T14:50:00.000Z",
-      "publishedTs": 1794408600000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ironworks-lead_2026-11-10-110340_erfr.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=sv4TBLn_4TDOLUo0nsC4mvgaWymILvT6c8WVrz5nGIw",
-      "excerpt": "Since opening its doors last month, the riverside warehouse space has welcomed global stars including Charlotte de Witte, Jamie Jones and Eric Prydz. Here’s what went down at the first run of shows Continue reading..."
     }
   ]
 }
