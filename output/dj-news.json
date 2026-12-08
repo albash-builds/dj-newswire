@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:39:26.097Z",
+  "generatedAt": "2026-12-08T23:08:53.379Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,70 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "fetch failed"
+      "error": "Unexpected close tag\nLine: 0\nColumn: 170\nChar: >"
     }
   ],
   "items": [
+    {
+      "id": "f5961c72d13356866a689ed8518e70b87554fb94",
+      "title": "Mixmag’s Artists Who Defined The Year 2026 In Dance Music",
+      "link": "https://mixmag.net/feature/artists-djs-producers-defined-year-2026-best-dance-electronic-music",
+      "published": "2026-12-08T18:30:00.000Z",
+      "publishedTs": 1796754600000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+      "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
+    },
+    {
+      "id": "067519e7fcba2063fe2be65f15e8a92db2b5ec7b",
+      "title": "Artists demand transparency from Pioneer Works following Palantir event",
+      "link": "https://mixmag.net/read/open-letter-demanding-transparency-pioneer-works-following-palantir-event-launched-artists-news",
+      "published": "2026-12-08T17:30:00.000Z",
+      "publishedTs": 1796751000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/pioneer-works.jpg?fit=cover&quality=82&width=660&s=iiU2Eker7TlOS-Kxhsxbj48m_ROF_L5GScwHelpmLR8",
+      "excerpt": "Dozens of artists including DJ Haram, FAUZIA and Nourished By Time have signed the letter, refusing to partake in future programming at the Brooklyn venue Continue reading..."
+    },
+    {
+      "id": "87b4e33612fa0b418c517a52cd11a45be5267922",
+      "title": "Carl Craig joins class action image rights lawsuit against Suno",
+      "link": "https://mixmag.net/read/carl-craig-named-class-action-lawsuit-against-ai-music-firm-suno-news",
+      "published": "2026-12-08T14:59:00.000Z",
+      "publishedTs": 1796741940000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Carl-Craig-press-photo.jpg?fit=cover&quality=82&width=660&s=EozGhoxpAmhRLx2_4q_C7RP-TkAAVNzm7aFRC02Di2Y",
+      "excerpt": "Court documents claim that the AI music firm generates &quot;musician-based output&quot; when users search specific artists&#039; names Continue reading..."
+    },
+    {
+      "id": "e75ea2dcdac6bab136a10bb89f650d881a64956a",
+      "title": "Banksy pays homage to Michael Caine with latest London artwork",
+      "link": "https://mixmag.net/read/banksy-reveals-michael-caine-tribute-art-news",
+      "published": "2026-12-08T13:30:00.000Z",
+      "publishedTs": 1796736600000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Banksy_2026-12-08-134331_ufqt.jpg?fit=cover&quality=82&width=660&s=ZBcINws9t26D3Eg-9kCMAcsaoCgC1dBeJ1yr0XO4Xw4",
+      "excerpt": "The elusive street artist claimed the piece, located on a brick wall on Gwydyr House, Whitehall, as a tribute to the Oscar-winning actor who died last week, aged 93 Continue reading..."
+    },
+    {
+      "id": "e21c98aba877c22d72884918fda2a4a24af1b244",
+      "title": "James Blake’s music streaming platform Vault shuts down after two years",
+      "link": "https://mixmag.net/read/james-blake-music-platform-vault-shuts-down-two-years-news",
+      "published": "2026-12-08T12:24:00.000Z",
+      "publishedTs": 1796732640000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/james-blake-credit-Harrison-Adair.jpg?fit=cover&quality=82&width=660&s=KkQyJ2BNGa-M-T0mOYv0tN-Sta_urzch1QbVHg2aSgs",
+      "excerpt": "The platform, made to challenge &quot;unfair&quot; streaming revenue, will shutter at the end of the year Continue reading..."
+    },
     {
       "id": "852bf9d8aea49289e073e9cb3376ca9111538586",
       "title": "Can You Hear the Sound?",
@@ -596,7 +656,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
+      "image": "",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -716,7 +776,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -776,7 +836,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -836,7 +896,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
+      "image": "",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     },
     {
@@ -896,7 +956,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/iceland-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=xLeAD1JEZSiVXN_OJHKlPWsq9PXe2U3dXLekb6gOdb4",
+      "image": "",
       "excerpt": "The gentrification that has followed tourism in Iceland is pushing music venues out. In a country where few nightlife spaces exist, we visited the annual showcase festival Iceland Airwaves to find out how its music scenes are thriving de…"
     },
     {
@@ -920,7 +980,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Rossi-testbed-000.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=7_Ys-yA3k_WD3zGVUawWhoVuwJz4sMqiENZnB4cbHCg",
+      "image": "",
       "excerpt": "The warehouse venue, which relaunched in October following renovations, has shared details of an exciting plethora of acts coming up throughout the remainder of 2026 and into 2027 Continue reading..."
     },
     {
@@ -1066,66 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/resident-club-mcr.jpg?fit=cover&quality=82&width=660&s=58AogRIfS2xkgJyF5xua1tkxg79ZmDkZl_gCe98fKQA",
       "excerpt": "The venue also comprises a five-floor bar and kitchen Continue reading..."
-    },
-    {
-      "id": "38fb01620063a70b83ef8abb9c66cdec2a5ed78b",
-      "title": "12 DJs pay tribute to Juan Atkins",
-      "link": "https://mixmag.net/feature/12-djs-pay-tribute-to-juan-atkins",
-      "published": "2026-11-13T12:00:00.000Z",
-      "publishedTs": 1794571200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/juan-atkins-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=paSFTGvBNRnbE04FFh36sRaqJEQcPgaI0cSQzyXu1no",
-      "excerpt": "The late techno originator seeded influence across the very breadth of dance music, inspiring DJs all over the globe. We ask 12 artists what Juan Atkins meant to them. Continue reading..."
-    },
-    {
-      "id": "e09e68f2eaf6ea3933f77dfa52f7b677e71ddc22",
-      "title": "Beloved Jersey club producer DJ Saucy P has died",
-      "link": "https://mixmag.net/read/jersey-club-producer-fatman-scoop-collaborator-dj-saucy-p-has-died-news",
-      "published": "2026-11-12T16:00:00.000Z",
-      "publishedTs": 1794499200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/dj-saucy-p.jpg?fit=cover&quality=82&width=660&s=hGtzPojRK-OiAG9-VVUy7odml8Mn7c3msQki1mtX9Po",
-      "excerpt": "He’s remembered for having a “heart of gold” and “living out his dreams through music” Continue reading..."
-    },
-    {
-      "id": "ec896cde46e026d050bb0212e703b5de2383e992",
-      "title": "UK cultural organisations urge Andy Burnham to break EU touring deadlock",
-      "link": "https://mixmag.net/read/uk-cultural-organisations-urge-andy-burnham-break-eu-touring-deadlock-news",
-      "published": "2026-11-12T12:49:00.000Z",
-      "publishedTs": 1794487740000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/CEC-EU-Touring.jpg?fit=cover&quality=82&width=660&s=5STYueyLv2rUzC5qGMz2sMjDGtdzuvH67wzx7v7Wx94",
-      "excerpt": "According to a survey from UK Music, 95% of touring musicians have reported a loss of earnings since Brexit Continue reading..."
-    },
-    {
-      "id": "7b20025a31ce9c928aa16d727bdb198e538c3a26",
-      "title": "Vinyl featuring music from Earth has travelled almost one light-day away, NASA says",
-      "link": "https://mixmag.net/read/vinyl-featuring-music-earth-travelled-almost-one-light-day-away-nasa-news",
-      "published": "2026-11-12T12:00:00.000Z",
-      "publishedTs": 1794484800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/nasa-record-space.jpg?fit=cover&quality=82&width=660&s=QUeRw3JbAyEt6cEA572N0kkOr7dLNlmKINBGLq30qZQ",
-      "excerpt": "After almost 50 years, a spacecraft carrying the record is due to reach 16 billion miles from Earth next week Continue reading..."
-    },
-    {
-      "id": "72bcae6b96c9404309606e17c7800df321208872",
-      "title": "The Mix 130: Jacques Greene",
-      "link": "https://mixmag.net/feature/the-mix-130-jacques-greene-jg-montreal-dj-album-club",
-      "published": "2026-11-11T18:20:00.000Z",
-      "publishedTs": 1794421200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "The Montreal DJ and producer highlights the club obsessions that have informed his latest album &#039;jg&#039;, and speaks to Megan Townsend about post-COVID dancefloors, the Tiga DJ sets that rewired his brain, and the parallels between…"
     }
   ]
 }
