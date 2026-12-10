@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T00:35:44.670Z",
+  "generatedAt": "2026-12-10T15:03:09.543Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,18 @@
     }
   ],
   "items": [
+    {
+      "id": "8b216fe2a5f6d9ced85634801c60c5fb255d4c85",
+      "title": "South Korean culture minister pledges to lift \"dancing ban\" for music venues",
+      "link": "https://mixmag.net/read/south-korean-culture-minister-proposes-new-legal-protection-for-dancing-at-music-venues-news",
+      "published": "2026-12-10T14:00:00.000Z",
+      "publishedTs": 1796911200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Seoul_2026-12-10-142231_ntzr.png?fit=cover&quality=82&width=660&s=msvj-Dm13biBaQERyFyoLHwXbQ8iDg91lueVt3VYVn0",
+      "excerpt": "Venues that also serve food are currently prohibited from allowing dancing under the country&#039;s licensing laws Continue reading..."
+    },
     {
       "id": "e25179b3c469a1cf994bfe9e692c4ef393b001d1",
       "title": "Fyre Festival is back for round two after cutting ties with Billy McFarland",
@@ -920,7 +932,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
+      "image": "",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -1052,7 +1064,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Gallery1986_Tautvydas_Stukas25.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8sjwsqof-TJzRURNc0zN-n7do9LeuzHYpIUux-AJ560",
+      "image": "",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     },
     {
@@ -1114,18 +1126,6 @@
       "categories": [],
       "image": "",
       "excerpt": "In our recent poll, 66% of you said that you had someone on the decks at your last house party – here&#039;s why AlphaTheta&#039;s compact DJ controller will make it even easier to get the crowd dancing on home turf Continue reading..."
-    },
-    {
-      "id": "7cd421c4e78587befeb7ecc82e8c06720bed87cf",
-      "title": "Wigan-based radio station Alltrax is offering paid DJ residencies",
-      "link": "https://mixmag.net/read/wigan-based-radio-station-alltrax-offer-paid-dj-residencies-news",
-      "published": "2026-11-16T14:47:00.000Z",
-      "publishedTs": 1794840420000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/alltrax_2026-11-16-141004_caig.jpg?fit=cover&quality=82&width=660&s=4B44KbmTjYzUT0aLyas12EyKknLeqtJcm1cDCZCicts",
-      "excerpt": "The station hopes to tackle the &quot;often unpaid model of grassroots radio&quot; while championing emerging talent outside of Manchester&#039;s city centre Continue reading..."
     }
   ]
 }
