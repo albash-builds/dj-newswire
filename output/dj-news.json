@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:50:32.891Z",
+  "generatedAt": "2026-12-10T00:35:44.670Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,90 @@
     }
   ],
   "items": [
+    {
+      "id": "e25179b3c469a1cf994bfe9e692c4ef393b001d1",
+      "title": "Fyre Festival is back for round two after cutting ties with Billy McFarland",
+      "link": "https://mixmag.net/read/fyre-festival-back-round-two-after-cutting-ties-billy-mcfarland-news",
+      "published": "2026-12-09T21:00:00.000Z",
+      "publishedTs": 1796850000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/fyre-2017.jpg?fit=cover&quality=82&width=660&s=aij_Uf0eVSTyt0lL8GkJkv4ibrws6vJr4MliNz9Gep0",
+      "excerpt": "The festival marks 10 years since the disastrous 2017 event with its promised return next year, this time in Fiji Continue reading..."
+    },
+    {
+      "id": "cc71ef291cb015af6f1cd0fb147c8bc3ae8c884c",
+      "title": "Mixmag’s Essential Dancefloor Tracks Of 2026",
+      "link": "https://mixmag.net/feature/best-essential-dance-music-dancefloor-tracks-2026-playlist",
+      "published": "2026-12-09T20:00:00.000Z",
+      "publishedTs": 1796846400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/BANEGR-MM26-WEB-002.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=czkMUexnbwf2lGH2xazSjtV3Sh6KPeP2aqA0wiqJwMA",
+      "excerpt": "In a year marked by maximalist, crossover in dance music, these are the defining tracks of 2026 Continue reading..."
+    },
+    {
+      "id": "75d57c9d4df7f35835303ad684c5a76561813640",
+      "title": "The Mix 134: salute",
+      "link": "https://mixmag.net/feature/the-mix-134-salute-infinite-passion-club-house-dj-interview",
+      "published": "2026-12-09T18:11:00.000Z",
+      "publishedTs": 1796839860000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_salute2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=poIFyv4gas75RM3QmYzdbYyhWuteZdCesFTa9dCNX9Q",
+      "excerpt": "From infinite passion and beyond, salute delivers a hypnotic house voyage for this edition of The Mix, and speaks to Megan Townsend about club crowd philosophies, optimism for the US house music renaissance and getting plaudits from Mado…"
+    },
+    {
+      "id": "e5fc73594c37bdeed0c47d6e4d59517146e0d4a8",
+      "title": "GTA VI inducted into National Library of France’s cultural heritage collection",
+      "link": "https://mixmag.net/read/gta-vi-inducted-into-national-library-frances-cultural-heritage-collection-news",
+      "published": "2026-12-09T17:16:00.000Z",
+      "publishedTs": 1796836560000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/gta-france.jpg?fit=cover&quality=82&width=660&s=a0XYYOUw3YdOIDSiu9hSuoud2-V3CVhk4YBxfbsyBFs",
+      "excerpt": "An exhibition dedicated to Vice City, the game’s fictional setting, is also being hosted by the MK2 Bibliothèque cinema in Paris Continue reading..."
+    },
+    {
+      "id": "1d8200fa02f12ed2cc50e7f96f00e0c87318c86a",
+      "title": "YouTube to launch vocal likeness tool to detect AI clones",
+      "link": "https://mixmag.net/read/youtube-launch-vocal-likeness-tool-detect-ai-clones-news",
+      "published": "2026-12-09T16:00:00.000Z",
+      "publishedTs": 1796832000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/youtube-ai-likeness.jpg?fit=cover&quality=82&width=660&s=WSDalUiIKyu9N7qLd59JmxoZnynuf8YRE33Y87ASYFo",
+      "excerpt": "The platform also announced that it will demonetise fully AI-generated tracks Continue reading..."
+    },
+    {
+      "id": "95dbe6e9b747cf09d53b86971d01ad80561b5c5c",
+      "title": "Glasgow's TRNSMT Festival will not return in 2027",
+      "link": "https://mixmag.net/read/glasgow-trnsmt-cancelled-axed-2027-nine-years-news",
+      "published": "2026-12-09T14:21:00.000Z",
+      "publishedTs": 1796826060000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/TRNSMT.jpg?fit=cover&quality=82&width=660&s=4gL8O7a9h5M0EZdLAv2Li8iQRGqZ9gKfvRhMq96BrLE",
+      "excerpt": "Organisers have cited soaring operating costs behind their decision to axe one of Scotland&#039;s biggest music festivals Continue reading..."
+    },
+    {
+      "id": "8ba9c7bb10516932cc133013d6a39599109d707d",
+      "title": "Daft Punk’s Thomas Bangalter to curate music festival in Japan",
+      "link": "https://mixmag.net/read/daft-punk-thomas-bangalter-curate-japanese-music-festival-news",
+      "published": "2026-12-09T12:40:00.000Z",
+      "publishedTs": 1796820000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/thomas-bangalter_2026-06-23-104219_qkdu.jpg?fit=cover&quality=82&width=660&s=26xZt3CIxEVq8URSNJiQ0q6AwyTZQpnaJhWvOTXRzWE",
+      "excerpt": "He&#039;s set to curate a variety of musical experiences for biannual Kyoto festival Kyotophonie next year Continue reading..."
+    },
     {
       "id": "626f3fef5955f66e00bf6985cb5ed2c23da054b1",
       "title": "o/i",
@@ -91,7 +175,7 @@
     },
     {
       "id": "e21c98aba877c22d72884918fda2a4a24af1b244",
-      "title": "James Blake’s music streaming platform Vault shuts down after two years",
+      "title": "James Blake’s music streaming platform Vault is shutting down after two years",
       "link": "https://mixmag.net/read/james-blake-music-platform-vault-shuts-down-two-years-news",
       "published": "2026-12-08T12:24:00.000Z",
       "publishedTs": 1796732640000,
@@ -716,7 +800,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -776,7 +860,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -968,7 +1052,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Gallery1986_Tautvydas_Stukas25.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=8sjwsqof-TJzRURNc0zN-n7do9LeuzHYpIUux-AJ560",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     },
     {
@@ -1042,90 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/alltrax_2026-11-16-141004_caig.jpg?fit=cover&quality=82&width=660&s=4B44KbmTjYzUT0aLyas12EyKknLeqtJcm1cDCZCicts",
       "excerpt": "The station hopes to tackle the &quot;often unpaid model of grassroots radio&quot; while championing emerging talent outside of Manchester&#039;s city centre Continue reading..."
-    },
-    {
-      "id": "7470aad33061adcdc109e78c13faf7064c056201",
-      "title": "New music discovery website lets you scroll through over 70,000 DJ sets",
-      "link": "https://mixmag.net/read/new-music-discovery-website-lets-you-scroll-through-over-70-000-dj-sets-news",
-      "published": "2026-11-16T12:30:00.000Z",
-      "publishedTs": 1794832200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/app-selector.jpg?fit=cover&quality=82&width=660&s=ggwQT6k141i5oJqo7SMunGSZR-n9e91-r_We8R9w3Fw",
-      "excerpt": "58 different channels feature on The Selector, with almost 2,000 Mixmag sets available to watch Continue reading..."
-    },
-    {
-      "id": "6a90bef5bfe7826f29350fb19cde57e53c1f2a6e",
-      "title": "Robyn says Eurovision Song Contest is \"just shit\" now",
-      "link": "https://mixmag.net/read/robyn-says-eurovision-song-contest-is-just-shit-now-news",
-      "published": "2026-11-16T11:49:00.000Z",
-      "publishedTs": 1794829740000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Robyn.jpg?fit=cover&quality=82&width=660&s=FV_GeawdbUWnD6xgDHMrB7weHS0N8lSU0mGVF8XA_nk",
-      "excerpt": "The Swedish musician claims that she &quot;doesn&#039;t really watch&quot; the yearly contest because &quot;we don&#039;t have ABBA anymore&quot; Continue reading..."
-    },
-    {
-      "id": "8d03c7828779ffee8ae5f4a7bb98ad69f8e7a831",
-      "title": "Duran Duran’s Roger Taylor steps back from band amid struggles with tinnitus",
-      "link": "https://mixmag.net/read/duran-duran-roger-taylor-steps-back-band-amid-struggles-tinnitus-news",
-      "published": "2026-11-16T11:00:00.000Z",
-      "publishedTs": 1794826800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/duran-duran-drummer.jpg?fit=cover&quality=82&width=660&s=lKdXt2tgRlmb48h97751VfvTes8Pbji8L9V7zkXziEc",
-      "excerpt": "The drummer, who has been part of the group for over 45 years, said he &quot;must now listen&quot; to his body Continue reading..."
-    },
-    {
-      "id": "9672de175ef074cd2d5b35d9fa16655ae65bd6d5",
-      "title": "New music on our radar this week: Ecco2k, Bonobo, Saint Ludo and Ceebo",
-      "link": "https://mixmag.net/read/new-music-on-our-radar-this-week-ecco2k-saint-ludo-bonobo-news",
-      "published": "2026-11-15T10:00:00.000Z",
-      "publishedTs": 1794736800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/new-photo.png?fit=cover&quality=82&width=660&s=ol6je9pnO6VD4zfF1gtUQMUtNNhTxIjEve81sHUFdFI",
-      "excerpt": "All the biggest releases on our radar Continue reading..."
-    },
-    {
-      "id": "6a3c05ad9aa63a29ffc2150dc494283b853c77b0",
-      "title": "Festival line-ups you might have missed: RALLY, Øya, Terminal V",
-      "link": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-rally-%C3%B8ya-terminal-v-news",
-      "published": "2026-11-14T10:00:00.000Z",
-      "publishedTs": 1794650400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Rally-Angelina-Nikolayeva.jpg?fit=cover&quality=82&width=660&s=MFyDN6OIF2l28Fjn8SemkTb3GIb-LRWEktcOAm52G9g",
-      "excerpt": "Rounding up festival news from across the dance and electronic world Continue reading..."
-    },
-    {
-      "id": "4b043f56a9b93544cdf91ac2e8afe75bddffd490",
-      "title": "Independent record stores to host GTA VI album listening parties next week",
-      "link": "https://mixmag.net/read/independent-record-stores-to-host-gta-vi-album-listening-parties-next-week-news",
-      "published": "2026-11-13T15:49:00.000Z",
-      "publishedTs": 1794584940000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/GTA-VI-listening.jpg?fit=cover&quality=82&width=660&s=68gal_A5NORiXCjsXrGmrlb3V-q4UCUgML7_ocpHEhQ",
-      "excerpt": "Stores across the US, UK, Germany, South Korea, France, Australia and more will play the record ahead of the game&#039;s release on November 19 Continue reading..."
-    },
-    {
-      "id": "101b2068594771b9cc89201dc3d843ab97cce607",
-      "title": "New nightclub and record store opens in Manchester, Resident",
-      "link": "https://mixmag.net/read/new-nightclub-record-store-opens-manchester-resident-news",
-      "published": "2026-11-13T13:30:00.000Z",
-      "publishedTs": 1794576600000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/resident-club-mcr.jpg?fit=cover&quality=82&width=660&s=58AogRIfS2xkgJyF5xua1tkxg79ZmDkZl_gCe98fKQA",
-      "excerpt": "The venue also comprises a five-floor bar and kitchen Continue reading..."
     }
   ]
 }
