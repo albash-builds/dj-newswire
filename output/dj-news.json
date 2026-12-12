@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:10:54.891Z",
+  "generatedAt": "2026-12-12T16:31:52.383Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,44 @@
     }
   ],
   "items": [
+    {
+      "id": "7c559c01d47a5778c9a3f08a0ffcc6ea240eb265",
+      "title": "What went down at Foot Locker and Nike’s slick takeover of Glasgow’s The Berkeley Suite",
+      "link": "https://mixmag.net/feature/what-went-down-foot-locker-nike-slick-takeover-glasgows-berkeley-suite",
+      "published": "2026-12-12T09:00:00.000Z",
+      "publishedTs": 1797066000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/foot-locker-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=1Fp2DJic_mku21HtcB_gKqoDQwBsHuY74e2w_aK9fJ0",
+      "excerpt": "To mark the launch of the new Tn Glasgow treads, we go inside the free club night that brought hometown heroes together in a celebration of the city Continue reading..."
+    },
+    {
+      "id": "e437945c9a8e3088d4350918084ef425ac9d11db",
+      "title": "Festival line-ups you might have missed: Terminal V Croatia, Into The Woods, Movement Detroit",
+      "link": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-terminal-v-electric-horizon-into-the-woods-lists",
+      "published": "2026-12-12T08:00:00.000Z",
+      "publishedTs": 1797062400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/terminal-v-croatia_2026-12-11-183003_glzz.jpg?fit=cover&quality=82&width=660&s=10AgmE8zFT8-erc8112Bi8r2DOLZWyXCtPfAwc7QIlI",
+      "excerpt": "Rounding up festival news from across the dance and electronic world Continue reading..."
+    },
+    {
+      "id": "7de36a4ad519bc669564ab624e832db7f226b843",
+      "title": "NO DAWT",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/omega-db-no-dawt/",
+      "published": "2026-12-12T06:41:20.000Z",
+      "publishedTs": 1797057680000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Omega-dB-NO-DAWT.jpg",
+      "excerpt": "Dualidad que no escuece ni está reñida con la calidad. Conozco el universo sonoro de Omega dB desde hace años,... La entrada NO DAWT se publicó primero en MondoSonoro ."
+    },
     {
       "id": "d8601263bd5cbd8225b9da895d4c51a577fe47f5",
       "title": "Music video company Vevo to shut down in 2027",
@@ -249,7 +287,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+      "image": "",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -535,7 +573,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
+      "image": "",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -587,20 +625,6 @@
       "excerpt": "The collection features platinum records, synths, film memorabilia, toys, vinyl and much more Continue reading..."
     },
     {
-      "id": "2dec4808b8619be60223ab257f7124e60c1043b2",
-      "title": "Madarikatu",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/barrrk-madarikatu/",
-      "published": "2026-12-02T07:23:54.000Z",
-      "publishedTs": 1796196234000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/barrrk.jpg",
-      "excerpt": "Año y pico atrás el joven cuarteto de Laudio BARRRK hacía su debut con “Walking about”, un EP, casi minilp,... La entrada Madarikatu se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "914251cb9c2062448849623f5b62978dfe5aebed",
       "title": "The Best Tracks Of The Year 2026 So Far",
       "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
@@ -609,7 +633,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -765,7 +789,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/hi-ibiza-2026.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=gG0I-xRoFCxzlpQzqGOLDVOscOCV2WTMie3WSLhe4dw",
+      "image": "",
       "excerpt": "An analysis of more than 375 club nights between May and October reveals that these are the most-spun tunes at some of the White Isle’s beloved clubs Continue reading..."
     },
     {
@@ -873,7 +897,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -909,7 +933,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/isla-functions.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Zi8CQQLymvzCIZcGDmqHRInSTDOQ_aVtMbw6TEgtNHA",
+      "image": "",
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
@@ -933,7 +957,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -993,7 +1017,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -1053,7 +1077,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
+      "image": "",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     },
     {
@@ -1065,7 +1089,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_mc22.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDJnt0okeLLwKrnwZYWgkzUOGSKbKcIxDDrU4ag5r8M",
       "excerpt": "The Austrian artist shares a free-flowing mix that feels like levitating in a digital breeze for listeners, and speaks to Martyn Pepperell about the “magic” of discovering DAWs, surviving the LA songwriting system, and creating formative…"
     },
     {
@@ -1103,30 +1127,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/glasto-2027-lineup.jpg?fit=cover&quality=82&width=660&s=d4Nlig8hHndSZQxeGwwjSky3-IThrozvLSZSviqEItU",
       "excerpt": "The first wave of names for next year’s edition, including the Pyramid Stage headliners, have been revealed Continue reading..."
-    },
-    {
-      "id": "d7ac2b19b11c2b47593ab29b66e803645748d0ff",
-      "title": "As gentrification culls Reykjavik’s venues, Iceland Airwaves gives local music a stage",
-      "link": "https://mixmag.net/feature/gentrification-culls-reykjaviks-venues-iceland-airwaves-gives-local-music-stage-festival-review",
-      "published": "2026-11-17T18:50:00.000Z",
-      "publishedTs": 1794941400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "The gentrification that has followed tourism in Iceland is pushing music venues out. In a country where few nightlife spaces exist, we visited the annual showcase festival Iceland Airwaves to find out how its music scenes are thriving de…"
-    },
-    {
-      "id": "6a1c42da10a786729811a1ac02003390e9999613",
-      "title": "Vilnius Nights is an ambitious gateway into Lithuania's quality club scene",
-      "link": "https://mixmag.net/feature/vilnius-nights-lithuania-nightlife-club-scene-gallery-elastica-anna-mesha-cornercafe",
-      "published": "2026-11-17T17:01:00.000Z",
-      "publishedTs": 1794934860000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
     }
   ]
 }
