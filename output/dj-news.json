@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T07:55:33.069Z",
+  "generatedAt": "2026-12-12T01:10:54.891Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,97 @@
     }
   ],
   "items": [
+    {
+      "id": "d8601263bd5cbd8225b9da895d4c51a577fe47f5",
+      "title": "Music video company Vevo to shut down in 2027",
+      "link": "https://mixmag.net/read/music-video-vevo-to-shut-down-2027-after-17-years-news",
+      "published": "2026-12-11T17:12:00.000Z",
+      "publishedTs": 1797009120000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/vevo-shut-down.jpg?fit=cover&quality=82&width=660&s=LNFvOzZwkpqRDwcXZLk8htGrFJMVoCcPQnVTwZU-xF4",
+      "excerpt": "The brand will cease operations in March 2027 after 17 years Continue reading..."
+    },
+    {
+      "id": "185817060da8dfab21376b1c221f8e9c6b68c1e6",
+      "title": "The standout electronic music gear and tech trends of 2026",
+      "link": "https://mixmag.net/feature/best-electronic-music-gear-hardware-software-tech-trends-2026",
+      "published": "2026-12-11T16:31:00.000Z",
+      "publishedTs": 1797006660000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/TECH-MM26-WEB-002.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Ks_sgikScMbmiGbIL8KUXePXCmRWI8Y4S8dFvVfOVRY",
+      "excerpt": "A selective snapshot of 2026 through electronic music software and hardware Continue reading..."
+    },
+    {
+      "id": "e45073abb243e12500bda61ebb43cc5e46798a27",
+      "title": "Airea aldatu egin da",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/saguxar-airea-aldatu-egin-da/",
+      "published": "2026-12-11T15:17:46.000Z",
+      "publishedTs": 1797002266000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Saguxar.jpg",
+      "excerpt": "Kantu bat sortzeko moduak eta horren atzean dauden baldintza materialek zehatz-mehatz markatzen dute lan baten barne-arkitektura. Ane Segurolaren ibilbideak oztopoak... La entrada Airea aldatu egin da se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "2d02e68ee7e5e857c7ed9dc9f864ed0c0c8c14c1",
+      "title": "A new film about Ahadadream, I AM P ★ K I, is out now",
+      "link": "https://mixmag.net/read/ahadadream-documentary-film-i-am-p-k-i-news",
+      "published": "2026-12-11T15:12:00.000Z",
+      "publishedTs": 1797001920000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ahadadream-documentary.jpg?fit=cover&quality=82&width=660&s=ya3bMcQKmAPDzWp6A7WGsF9daA6YJP-cCVfwIujxIKM",
+      "excerpt": "The 11-minute documentary looks at the formative moments in the DJ-producer&#039;s life and music career Continue reading..."
+    },
+    {
+      "id": "4093a78d21291ee63d0b20813c76d74f55426dbd",
+      "title": "Legendary Glasgow nightclub The Garage to close after 32 years",
+      "link": "https://mixmag.net/read/legendary-glasgow-nightclub-the-garage-close-after-32-years-news",
+      "published": "2026-12-11T12:02:00.000Z",
+      "publishedTs": 1796990520000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/the-garage-glasgow-shut.jpg?fit=cover&quality=82&width=660&s=Thjw7OoJ9jfXqnTjYGBqlUPec0NwrBEHFlEuX5GFORw",
+      "excerpt": "The news was shared just days after the club was acquired by its new owner Continue reading..."
+    },
+    {
+      "id": "22f406eaef55d9bb82cea45b7232b66acd1429a4",
+      "title": "Materiales para la destrucción",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/charnego-materiales-para-la-destruccion/",
+      "published": "2026-12-11T11:33:28.000Z",
+      "publishedTs": 1796988808000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/charnego-Materiales-para-la-destruccion.jpg",
+      "excerpt": "Compuesto por músicos de bandas como Atención Tsunami, Being Berber o Biznaga, Charnego debutaron en la era pospandémica con “Regreso... La entrada Materiales para la destrucción se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "b32a6fdf2d0104852208ae9bb1cde447311fb5a8",
+      "title": "Egoísta",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/julia-sabate-egoista/",
+      "published": "2026-12-11T10:01:10.000Z",
+      "publishedTs": 1796983270000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos",
+        "Julia Sabaté Egoísta"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Julia-Sabate-Egoista.jpg",
+      "excerpt": "Catorce canciones y treinta y seis minutos para adentrarse en el universo creativo de Julia Sabaté. En “Egoísta”, la artista... La entrada Egoísta se publicó primero en MondoSonoro ."
+    },
     {
       "id": "76208864c1adf152b25c4488ef13f76d35d48472",
       "title": "Mixmag's Artists To Watch In 2027",
@@ -468,7 +559,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -518,7 +609,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -544,20 +635,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/rwd-grime.jpg?fit=cover&quality=82&width=660&s=I435nGflrxfLsjTUqkfx-BTNX10OKmDWeoMsOfgzJpI",
       "excerpt": "Over 176,000 posts shared on the forum between 2001 and 2009 have been restored and shared Continue reading..."
-    },
-    {
-      "id": "3432be3246f01885347639870053cc47e9e49bf9",
-      "title": "Vida/Muerte/Vida",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/mia-salazar-vida-muerte-vida/",
-      "published": "2026-12-01T15:17:47.000Z",
-      "publishedTs": 1796138267000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Mia-Salazar-Vida-Muerte-Vida.jpg",
-      "excerpt": "Erraríamos al pensar que “Vida/Muerte/Vida” es el bautismo discográfico de Mia Salazar, pese a ser, después de casi dos décadas... La entrada Vida/Muerte/Vida se publicó primero en MondoSonoro ."
     },
     {
       "id": "23569a17d2ffcab1393d0fe426c891b003f964e9",
@@ -596,20 +673,6 @@
       "excerpt": "Deaf Rave are hosting a series of sessions in London, starting in February Continue reading..."
     },
     {
-      "id": "2b6228a62e58f021b87595283d66b28044f0b228",
-      "title": "Gargot",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/gargot/",
-      "published": "2026-12-01T07:34:34.000Z",
-      "publishedTs": 1796110474000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/b1n0-Gargot.jpg",
-      "excerpt": "No nos engañemos. En los gargots, en los bocetos más marranos, ya se intuye la genialidad del artista. En la... La entrada Gargot se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "4bebec774e220cf8c2ad1d25839461ef95b730b7",
       "title": "Cork's Dali nightclub to relocate next year",
       "link": "https://mixmag.net/read/corks-dali-nightclub-relocate-next-year-news",
@@ -620,20 +683,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/dali-cork.png?fit=cover&quality=82&width=660&s=8dd_z7bAudm72rOSz5XMKxINQUSNsOLYN0gDJCUaeko",
       "excerpt": "The DIY venue will move on to pastures new following a final party on January 3 Continue reading..."
-    },
-    {
-      "id": "9feb6d23bfe31955eb09dfb5aacfedfc7ea4095f",
-      "title": "Orba",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/ni-hil-orba/",
-      "published": "2026-11-30T15:57:33.000Z",
-      "publishedTs": 1796054253000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/11/ni-hil.jpg",
-      "excerpt": "Badira diskoak entzulea harrapatzeko premia dutenak, eta badira, ezarian, barrura sartzen direnak. Ni Hil-en “Orba” bigarren multzo horretan kokatzen da.... La entrada Orba se publicó primero en MondoSonoro ."
     },
     {
       "id": "dc26d2e974dacc01b06148a8ea0109a7f4811af1",
@@ -824,7 +873,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -944,7 +993,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
+      "image": "",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -1004,7 +1053,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     },
     {
@@ -1016,7 +1065,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_mc22.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDJnt0okeLLwKrnwZYWgkzUOGSKbKcIxDDrU4ag5r8M",
+      "image": "",
       "excerpt": "The Austrian artist shares a free-flowing mix that feels like levitating in a digital breeze for listeners, and speaks to Martyn Pepperell about the “magic” of discovering DAWs, surviving the LA songwriting system, and creating formative…"
     },
     {
@@ -1078,54 +1127,6 @@
       "categories": [],
       "image": "",
       "excerpt": "A marathon party organised by the Vilnius Night Office brings a new dimension to the capital city’s nightlife, hoping to attract fresh energy and spark positive progress within the scene. Across a whirlwind weekend of club-hopping, Patri…"
-    },
-    {
-      "id": "cfd3059b56a88d45d33263fb2429dddd59d4b291",
-      "title": "Inside Rossi.'s biggest-ever Leeds headline show at TESTBED",
-      "link": "https://mixmag.net/feature/inside-rossis-biggest-ever-leeds-headline-show-at-testbed",
-      "published": "2026-11-17T17:00:00.000Z",
-      "publishedTs": 1794934800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Rossi-testbed-000.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=7_Ys-yA3k_WD3zGVUawWhoVuwJz4sMqiENZnB4cbHCg",
-      "excerpt": "The warehouse venue, which relaunched in October following renovations, has shared details of an exciting plethora of acts coming up throughout the remainder of 2026 and into 2027 Continue reading..."
-    },
-    {
-      "id": "61dd135cec41a475b70f0e0df17a335ea195c645",
-      "title": "72% of music streaming users want more transparency on AI music, study finds",
-      "link": "https://mixmag.net/read/72-percent-music-listeners-more-transparency-ai-music-streaming-platforms-news",
-      "published": "2026-11-17T15:46:00.000Z",
-      "publishedTs": 1794930360000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/AI-music-tablet.jpg?fit=cover&quality=82&width=660&s=Rd2c6TVg2dzzqr0ay_6w3ENW8RCD-lZhKXIbBb6GjYY",
-      "excerpt": "In a survey from Deezer, almost three-quarters of listeners believed they had no AI-generated music on their playlist, despite the fact that 57% of respondents did Continue reading..."
-    },
-    {
-      "id": "d3481fea173bd637ae53f7e6eb7fd70c6eb9dc94",
-      "title": "New exhibition celebrating Fatboy Slim’s career to open in Brighton next year",
-      "link": "https://mixmag.net/read/new-exhibition-celebrating-fatboy-slim-career-open-brighton-2027-news",
-      "published": "2026-11-17T13:00:00.000Z",
-      "publishedTs": 1794920400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/fatboy-slim-xhibition.jpg?fit=cover&quality=82&width=660&s=WM6J_IdIdcZNI4mKeYtmMs6xHl4eWsY6pzXVBqLyh2g",
-      "excerpt": "Running from May 2027 at Brighton Museum &amp; Art Gallery, the exhibition features artefacts, personal pieces, photos and more Continue reading..."
-    },
-    {
-      "id": "0bb48dae8c8c2f4768e3ee874d714358f7bcc100",
-      "title": "New York Mayor Zohran Mamdani appoints new nightlife director",
-      "link": "https://mixmag.net/read/new-york-mayor-zohran-mamdani-appoints-new-nightlife-director-news",
-      "published": "2026-11-17T11:00:00.000Z",
-      "publishedTs": 1794913200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/mamdani-nightlife.jpg?fit=cover&quality=82&width=660&s=J-MyMLL33JiTTjwwklVRo9f2qmcdhqnlOSNA4ggo1FM",
-      "excerpt": "Eric Thor has been made Director of the Office of Nightlife, aiming to support the industry from the “DJs and bartenders to security staff” Continue reading..."
     }
   ]
 }
