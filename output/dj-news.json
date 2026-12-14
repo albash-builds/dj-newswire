@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:36:09.090Z",
+  "generatedAt": "2026-12-14T10:28:27.758Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,34 @@
     }
   ],
   "items": [
+    {
+      "id": "d3f4da808dad8d1782fe03b930ae33aece299761",
+      "title": "Precisamente",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/kiko-veneno-precisamente/",
+      "published": "2026-12-14T10:27:10.000Z",
+      "publishedTs": 1797244030000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/kiko-veneno-precisamente.jpg",
+      "excerpt": "A Kiko Veneno siempre le ha sentado bien esa alegría un poco insolente de quien conoce todos los charcos, pero... La entrada Precisamente se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "5505c255d24f73346d38bcdced5ed27cb915811b",
+      "title": "Arder",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/vulcanizadas-arder/",
+      "published": "2026-12-14T08:16:37.000Z",
+      "publishedTs": 1797236197000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Vulcanizadas.jpg",
+      "excerpt": "Conviene, a la hora de intentar traducir el significado global de una obra, en este caso un disco, no obviar... La entrada Arder se publicó primero en MondoSonoro ."
+    },
     {
       "id": "83d69762a6e322c9a0951619a868abb3f3da5416",
       "title": "New music on our radar this week: Slayyyter, Orbital, deathtoricky",
@@ -299,7 +327,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+      "image": "",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -409,7 +437,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/WOLF-8-by-Alejandro-Santos.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=ycRxKfLU6bmVORgODgg8IuFXsUwQZUhUyVhDqArthmI",
+      "image": "",
       "excerpt": "The pioneering label&#039;s founder. real name Charlie Juárez, marks 15 years with reflections on pivotal records from Infinite Machine&#039;s catalogue Continue reading..."
     },
     {
@@ -485,7 +513,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=a1eaqn4ZTFbHXk-4kBnINyJKv9k63NOKimJZNLh1cVg",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     },
     {
@@ -537,34 +565,6 @@
       "excerpt": "The decision comes following police intervention at a recent event left attendees “frightened, hurt and humiliated”, according to Horst Continue reading..."
     },
     {
-      "id": "377684edea87ec3858bffc84debbaa63b52730e4",
-      "title": "Robar de recuerdo",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/caballo-prieto-azabache-robar-de-recuerdo/",
-      "published": "2026-12-03T07:37:06.000Z",
-      "publishedTs": 1796283426000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/caballo-prieto-azabache-Robar-de-recuerdo.jpg",
-      "excerpt": "Un equilibrio interesante, valioso y, por momentos, incluso hipnótico cruza y balancea la totalidad del que es segundo álbum de... La entrada Robar de recuerdo se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "9733d42b1af24f38d34940eeb896ebeabde1cff3",
-      "title": "Live at Harpa Hall, Reykjavik",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/bjork-orkestral-with-the-hamrahlio-choir/",
-      "published": "2026-12-03T07:06:05.000Z",
-      "publishedTs": 1796281565000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/bjork-album-slide.jpg",
-      "excerpt": "El Harpa Hall de Reikiavik secunda la ciudad desde el margen oceánico Suroeste. Un espacio de magia arquitectónica, representante del... La entrada Live at Harpa Hall, Reykjavik se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
       "title": "The Best Albums, EPs And Mixtapes Of The Year 2026 So Far",
       "link": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
@@ -585,7 +585,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
+      "image": "",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -609,7 +609,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
+      "image": "",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -645,7 +645,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -945,7 +945,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/isla-functions.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Zi8CQQLymvzCIZcGDmqHRInSTDOQ_aVtMbw6TEgtNHA",
+      "image": "",
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
@@ -969,7 +969,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1089,7 +1089,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     },
     {
