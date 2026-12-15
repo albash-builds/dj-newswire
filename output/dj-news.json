@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:28:27.758Z",
+  "generatedAt": "2026-12-15T08:17:21.416Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,34 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "fetch failed"
+      "error": "Unexpected close tag\nLine: 0\nColumn: 170\nChar: >"
     }
   ],
   "items": [
+    {
+      "id": "90a95dd22f93827860e4ce538ef5a35c24608d34",
+      "title": "Two dead and three hospitalised after attending Australian hardstyle festival",
+      "link": "https://mixmag.net/read/two-dead-three-hospitalised-following-suspected-drug-overdoses-sydney-festival-epik-news",
+      "published": "2026-12-14T14:23:00.000Z",
+      "publishedTs": 1797258180000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sydney-festival-deaths.jpg?fit=cover&quality=82&width=660&s=FsHP2X1_5rcYKJInSU4QbgevER9Qr_4jkS7Enk3SWXY",
+      "excerpt": "The festival, EPIK, said it is working “closely” with health officials following the suspected drug-related deaths and hospitalisations Continue reading..."
+    },
+    {
+      "id": "fed046f9aceb2af956951cb83177556c7869d784",
+      "title": "Broadwick Live to cease music programming at London’s DRUMSHEDS in 2027",
+      "link": "https://mixmag.net/read/broadwick-live-music-programming-end-london-drumsheds-2027-news",
+      "published": "2026-12-14T11:29:00.000Z",
+      "publishedTs": 1797247740000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drumsheds-final-shows.jpg?fit=cover&quality=82&width=660&s=PdOxLjXhBR3ftK8ksSu7wUFiZq3WYjh5_k_eFAGcGVE",
+      "excerpt": "The events giant confirmed that this season will be its last, with one final event in January Continue reading..."
+    },
     {
       "id": "d3f4da808dad8d1782fe03b930ae33aece299761",
       "title": "Precisamente",
@@ -573,7 +597,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Albums2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=T683JWUy6VyEq6EYVcQ4oenjgZglhL7WcXkYeyb6cAg",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
     },
     {
@@ -849,7 +873,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
+      "image": "",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -909,7 +933,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -969,7 +993,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1103,30 +1127,6 @@
       "categories": [],
       "image": "",
       "excerpt": "The Austrian artist shares a free-flowing mix that feels like levitating in a digital breeze for listeners, and speaks to Martyn Pepperell about the “magic” of discovering DAWs, surviving the LA songwriting system, and creating formative…"
-    },
-    {
-      "id": "da5b2ce061268bb9611bb85436ea7d493d399cc7",
-      "title": "New York queer bar staff allegedly pepper-sprayed in homophobic attack",
-      "link": "https://mixmag.net/read/new-york-queer-bar-staff-allegedly-pepper-sprayed-homophobic-attack-news",
-      "published": "2026-11-18T13:00:00.000Z",
-      "publishedTs": 1795006800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/nyc-animal-bar.jpg?fit=cover&quality=82&width=660&s=RCZDmoIMJapi-Zy8UJSFv3cFg23WGfrQOGbgoYSTnNU",
-      "excerpt": "ANIMAL in Williamsburg claimed that three members of its team were victim to the attack Continue reading..."
-    },
-    {
-      "id": "d40b84636c28e29bc34bf2f2a2243d15c0db6818",
-      "title": "Berlin venue Kraftwerk apologises for hosting exhibition for AI weapons manufacturer Helsing",
-      "link": "https://mixmag.net/read/berlins-kraftwerk-apologises-for-hosting-exhibition-for-ai-weapons-manufacturer-helsing-news",
-      "published": "2026-11-18T12:21:00.000Z",
-      "publishedTs": 1795004460000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Kraftwerk-1.png?fit=cover&quality=82&width=660&s=9MUjhlQoxww2pz4Eck8YnqP-RKS9jtVQYAmQnWtW21c",
-      "excerpt": "The venue was reportedly kitted out to resemble a &quot;military command post&quot; for the event Continue reading..."
     }
   ]
 }
