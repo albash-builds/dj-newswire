@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:17:21.416Z",
+  "generatedAt": "2026-12-16T04:07:29.373Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,60 @@
     }
   ],
   "items": [
+    {
+      "id": "1853e677e1be4c4260a28298872800f78a7475b6",
+      "title": "Cocoon",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/morphine-cocoon/",
+      "published": "2026-12-15T16:21:29.000Z",
+      "publishedTs": 1797351689000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Morphine-Cocoon.jpg",
+      "excerpt": "A Morphine no le quedó otra que desaparecer cuando inmediatamente lo hizo su líder, el inigualable Mark Sandman. Tan único... La entrada Cocoon se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "0a98a4bf7ad2158bcdfd7b5e62c25cd4f57e78fe",
+      "title": "Hollywood Saviour",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/hollywood-saviour/",
+      "published": "2026-12-15T15:44:30.000Z",
+      "publishedTs": 1797349470000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Al-Doyle-Hollywood-Saviour.jpg",
+      "excerpt": "Cuando eres el “chico para todo” de Hot Chip y LCD Soundsystem y un día decides volar solo, irremediablemente tu... La entrada Hollywood Saviour se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "6b6eeb586bb99e2a12e33cc2128f02c45a03e517",
+      "title": "Fyre Festival’s Andy King on the 2027 comeback and the Evian water saga",
+      "link": "https://mixmag.net/feature/fyre-festivals-andy-king-2027-comeback-evian-water-billy-mcfarland",
+      "published": "2026-12-15T12:16:00.000Z",
+      "publishedTs": 1797336960000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/andy-king-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=cMkNVPp9PaHgtXK4refzFQeDtIJv7-wGziGk5So3LeM",
+      "excerpt": "Now taking over the reins to bring Fyre Festival back after a decade in 2027, event producer Andy King talks to us about Billy McFarland’s $30 million debt, his plans for Fyre 2.0, and going the “extra mile” for Evian water Continue read…"
+    },
+    {
+      "id": "6aebbe501855154e00478f085a4021bceeb025e1",
+      "title": "Trentemøller",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/trentemoller-disco/",
+      "published": "2026-12-15T09:37:58.000Z",
+      "publishedTs": 1797327478000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Trentemoller-disco.jpg",
+      "excerpt": "Los veinte años que en 2026 ha cumplido su disco debut, “The Last Resort” (06), no han sido óbice para... La entrada Trentemøller se publicó primero en MondoSonoro ."
+    },
     {
       "id": "90a95dd22f93827860e4ce538ef5a35c24608d34",
       "title": "Two dead and three hospitalised after attending Australian hardstyle festival",
@@ -265,7 +319,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/BANEGR-MM26-WEB-002.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=czkMUexnbwf2lGH2xazSjtV3Sh6KPeP2aqA0wiqJwMA",
+      "image": "",
       "excerpt": "In a year marked by maximalist, crossover in dance music, these are the defining tracks of 2026 Continue reading..."
     },
     {
@@ -403,20 +457,6 @@
       "excerpt": "The platform, made to challenge &quot;unfair&quot; streaming revenue, will shutter at the end of the year Continue reading..."
     },
     {
-      "id": "852bf9d8aea49289e073e9cb3376ca9111538586",
-      "title": "Can You Hear the Sound?",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/head-holes-can-you-hear-the-sound/",
-      "published": "2026-12-07T18:22:06.000Z",
-      "publishedTs": 1796667726000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Head-Holes.jpg",
-      "excerpt": "Si atravesar la adolescencia es un ejercicio en sí mismo de ebullición sensorial, hacerlo formando parte de una banda de... La entrada Can You Hear the Sound? se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "5c12b2bd5800d3e01448bea229666b02ca4e990b",
       "title": "Minimalist and experimental composer La Monte Young dies aged 91",
       "link": "https://mixmag.net/read/minimalist-experimental-composer-la-monte-young-dies-aged-91-news",
@@ -461,22 +501,8 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/WOLF-8-by-Alejandro-Santos.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=ycRxKfLU6bmVORgODgg8IuFXsUwQZUhUyVhDqArthmI",
       "excerpt": "The pioneering label&#039;s founder. real name Charlie Juárez, marks 15 years with reflections on pivotal records from Infinite Machine&#039;s catalogue Continue reading..."
-    },
-    {
-      "id": "ef85d89f8c4602ba2fbc09b045d1610e67209e30",
-      "title": "Todo lo malo es cierto",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/la-linea-roja-todo-lo-malo-es-cierto/",
-      "published": "2026-12-04T13:22:43.000Z",
-      "publishedTs": 1796390563000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/linea-roja.jpg",
-      "excerpt": "El debut de La Línea Roja llega con título desconcertante pero sugerente: “Todo lo malo es cierto”. Dentro, once canciones... La entrada Todo lo malo es cierto se publicó primero en MondoSonoro ."
     },
     {
       "id": "f7069cfadc6e32ab874f2ed414d8d50a976c38c5",
@@ -503,20 +529,6 @@
       "excerpt": "‘Shy Occult&#039; and &#039;Laters&#039; are out now, with a vinyl release scheduled for March Continue reading..."
     },
     {
-      "id": "e69b30c7cdbbf791a859eff8521fdc1a5c390b25",
-      "title": "SWALLOW!",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/swallow/",
-      "published": "2026-12-04T09:38:34.000Z",
-      "publishedTs": 1796377114000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/ShyGirlCD.jpg",
-      "excerpt": "Visceral, pasional y tremendamente vulnerable. “SWALLOW!” es un discurso frontal sobre el amor incontrolable. Sobre el proceso de adaptación que... La entrada SWALLOW! se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "cfe07f73f843d1a7dd8aacd919f8c4f65456a01c",
       "title": "New online platform to offer support and resources for independent UK artists",
       "link": "https://mixmag.net/read/new-platform-provide-support-resources-independent-artists-off-label-news",
@@ -537,7 +549,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=a1eaqn4ZTFbHXk-4kBnINyJKv9k63NOKimJZNLh1cVg",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     },
     {
@@ -549,7 +561,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -633,7 +645,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -933,7 +945,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -993,7 +1005,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1113,20 +1125,8 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
-      "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
-    },
-    {
-      "id": "4783b37daeed58a480b9100a13c2d7bf817da260",
-      "title": "The Mix 131: Mietze Conte",
-      "link": "https://mixmag.net/feature/the-mix-131-mietze-conte-austria-dj-interview",
-      "published": "2026-11-18T17:34:00.000Z",
-      "publishedTs": 1795023240000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
       "image": "",
-      "excerpt": "The Austrian artist shares a free-flowing mix that feels like levitating in a digital breeze for listeners, and speaks to Martyn Pepperell about the “magic” of discovering DAWs, surviving the LA songwriting system, and creating formative…"
+      "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     }
   ]
 }
