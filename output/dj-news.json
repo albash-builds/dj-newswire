@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:48:29.085Z",
+  "generatedAt": "2026-12-16T22:54:15.010Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,24 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "fetch failed"
+      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
     }
   ],
   "items": [
+    {
+      "id": "b97bb20ccf52bb4b80d05e7cc8f253b519ca5059",
+      "title": "Burubero",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/ezezez-disco-burubero/",
+      "published": "2026-12-16T16:44:16.000Z",
+      "publishedTs": 1797439456000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Ezezez.jpg",
+      "excerpt": "Hay grupos que se acomodan en cuanto dan con la tecla y otros que, por puro nervio o por miedo... La entrada Burubero se publicó primero en MondoSonoro ."
+    },
     {
       "id": "79d03fa6d5d24eb44ad10e87ab474ffd04c555f0",
       "title": "Directo a Nadsat",
@@ -248,20 +262,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/TECH-MM26-WEB-002.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Ks_sgikScMbmiGbIL8KUXePXCmRWI8Y4S8dFvVfOVRY",
       "excerpt": "A selective snapshot of 2026 through electronic music software and hardware Continue reading..."
-    },
-    {
-      "id": "e45073abb243e12500bda61ebb43cc5e46798a27",
-      "title": "Airea aldatu egin da",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/saguxar-airea-aldatu-egin-da/",
-      "published": "2026-12-11T15:17:46.000Z",
-      "publishedTs": 1797002266000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Saguxar.jpg",
-      "excerpt": "Kantu bat sortzeko moduak eta horren atzean dauden baldintza materialek zehatz-mehatz markatzen dute lan baten barne-arkitektura. Ane Segurolaren ibilbideak oztopoak... La entrada Airea aldatu egin da se publicó primero en MondoSonoro ."
     },
     {
       "id": "2d02e68ee7e5e857c7ed9dc9f864ed0c0c8c14c1",
@@ -644,7 +644,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -884,7 +884,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -944,7 +944,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1064,7 +1064,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
+      "image": "",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
