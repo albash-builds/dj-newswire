@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:46:48.178Z",
+  "generatedAt": "2026-12-17T17:04:12.325Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,20 @@
     }
   ],
   "items": [
+    {
+      "id": "e008d7f6d10b566ca926d34fa5d51ea34eb3aa4d",
+      "title": "Lapsus",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/ultraligera-lapsus/",
+      "published": "2026-12-17T11:59:02.000Z",
+      "publishedTs": 1797508742000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/ultraligera-lapsus.jpg",
+      "excerpt": "Tras llamar la atención con su primer EP, “Europa” (2021), Ultraligera consiguieron atraer sobre sí todos los focos con su... La entrada Lapsus se publicó primero en MondoSonoro ."
+    },
     {
       "id": "bea193b390f4a6d12dcb73ab8cbafb88616ff07c",
       "title": "Haztamuka",
@@ -188,20 +202,6 @@
       ],
       "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/kiko-veneno-precisamente.jpg",
       "excerpt": "A Kiko Veneno siempre le ha sentado bien esa alegría un poco insolente de quien conoce todos los charcos, pero... La entrada Precisamente se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "5505c255d24f73346d38bcdced5ed27cb915811b",
-      "title": "Arder",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/vulcanizadas-arder/",
-      "published": "2026-12-14T08:16:37.000Z",
-      "publishedTs": 1797236197000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Vulcanizadas.jpg",
-      "excerpt": "Conviene, a la hora de intentar traducir el significado global de una obra, en este caso un disco, no obviar... La entrada Arder se publicó primero en MondoSonoro ."
     },
     {
       "id": "83d69762a6e322c9a0951619a868abb3f3da5416",
@@ -560,7 +560,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
+      "image": "",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -620,7 +620,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
+      "image": "",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -644,7 +644,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
+      "image": "",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -944,7 +944,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging though-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1004,7 +1004,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1064,7 +1064,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
+      "image": "",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -1124,7 +1124,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
+      "image": "",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     }
   ]
