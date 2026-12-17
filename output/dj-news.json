@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:01:07.852Z",
+  "generatedAt": "2026-12-17T10:46:48.178Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,24 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
+      "error": "fetch failed"
     }
   ],
   "items": [
+    {
+      "id": "bea193b390f4a6d12dcb73ab8cbafb88616ff07c",
+      "title": "Haztamuka",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/murgi-haztamuka/",
+      "published": "2026-12-17T07:27:11.000Z",
+      "publishedTs": 1797492431000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Murgi-Haztamuka.jpg",
+      "excerpt": "Nacido en 1982 en Donibane Lohitzune (Lapurdi), Tristtan Mourguy publicó su primer disco (“Trobador”) en 2015. De aquellos comienzos folkies... La entrada Haztamuka se publicó primero en MondoSonoro ."
+    },
     {
       "id": "b97bb20ccf52bb4b80d05e7cc8f253b519ca5059",
       "title": "Burubero",
@@ -224,20 +238,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/terminal-v-croatia_2026-12-11-183003_glzz.jpg?fit=cover&quality=82&width=660&s=10AgmE8zFT8-erc8112Bi8r2DOLZWyXCtPfAwc7QIlI",
       "excerpt": "Rounding up festival news from across the dance and electronic world Continue reading..."
-    },
-    {
-      "id": "7de36a4ad519bc669564ab624e832db7f226b843",
-      "title": "NO DAWT",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/omega-db-no-dawt/",
-      "published": "2026-12-12T06:41:20.000Z",
-      "publishedTs": 1797057680000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Omega-dB-NO-DAWT.jpg",
-      "excerpt": "Dualidad que no escuece ni está reñida con la calidad. Conozco el universo sonoro de Omega dB desde hace años,... La entrada NO DAWT se publicó primero en MondoSonoro ."
     },
     {
       "id": "d8601263bd5cbd8225b9da895d4c51a577fe47f5",
@@ -560,7 +560,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -620,7 +620,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -680,7 +680,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -836,7 +836,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/hi-ibiza-2026.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=gG0I-xRoFCxzlpQzqGOLDVOscOCV2WTMie3WSLhe4dw",
       "excerpt": "An analysis of more than 375 club nights between May and October reveals that these are the most-spun tunes at some of the White Isle’s beloved clubs Continue reading..."
     },
     {
@@ -1004,7 +1004,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1064,7 +1064,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sophia-stel-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=CqE6Y0W0emhESvPtsFstYnfoX9ULXIIZfVtWW-R1WHA",
       "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
     },
     {
@@ -1124,7 +1124,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
       "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     }
   ]
