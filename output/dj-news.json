@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:46:06.901Z",
+  "generatedAt": "2026-12-18T14:41:45.164Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,58 @@
     }
   ],
   "items": [
+    {
+      "id": "be734d4e24f2c809187879542ab46e9db785559d",
+      "title": "Blanco Envidia",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/ciutat-carlos-de-jacoba-blanco-envidia/",
+      "published": "2026-12-18T11:44:41.000Z",
+      "publishedTs": 1797594281000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Ciutat-Carlos-de-Jacoba-Blanco-Envidia.jpg",
+      "excerpt": "La improbable alianza entre Ciutat y Carlos de Jacoba puede entenderse como el enésimo esfuerzo del flamenco por sacudirse de... La entrada Blanco Envidia se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "6107cfb71b2e3150e687673aeb1fc9c1367c7637",
+      "title": "Manchester's White Hotel pushes back closure, will remain open until end of February 2027",
+      "link": "https://mixmag.net/read/manchesters-white-hotel-pushes-back-closure-will-remain-open-until-end-of-february-2027-news",
+      "published": "2026-12-18T11:00:00.000Z",
+      "publishedTs": 1797591600000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/TWH.jpg?fit=cover&quality=82&width=660&s=aVohDE6K66CO-m9x0A4aPPLPHswMc03iZdA4UosFHns",
+      "excerpt": "Despite having originally slated its closure for January, the Salford venue will remain open for an additional two months Continue reading..."
+    },
+    {
+      "id": "03cb4b527b8bafa8652a9d386c07001ccea4ea26",
+      "title": "Entropy",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/king-gizzard-the-lizard-wizard-entropy/",
+      "published": "2026-12-18T10:37:50.000Z",
+      "publishedTs": 1797590270000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/King-Gizzard-The-Lizard-Wizard-Entropy.jpg",
+      "excerpt": "El principal hándicap al que se enfrentan King Gizzard &#38; The Lizard Wizard es, obviamente, la saturación pura y dura,... La entrada Entropy se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "930ded0811599fc2bb2c1c4d0d421411e6ad9138",
+      "title": "New online archive is charting Berghain track IDs",
+      "link": "https://mixmag.net/read/new-online-archive-is-tracking-berghain-track-ids-news",
+      "published": "2026-12-18T10:00:00.000Z",
+      "publishedTs": 1797588000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Berghain-bday-news.png?fit=cover&quality=82&width=660&s=xvGBtbVPHPZCF7EyPNSoQg9I-TVeVuMJjPBj8gJzQNQ",
+      "excerpt": "Klubnacht ID has gathered over 5,000 tracks played at the Berlin nightclub Continue reading..."
+    },
     {
       "id": "e008d7f6d10b566ca926d34fa5d51ea34eb3aa4d",
       "title": "Lapsus",
@@ -152,20 +204,6 @@
       "excerpt": "Now taking over the reins to bring Fyre Festival back after a decade in 2027, event producer Andy King talks to us about Billy McFarland’s $30 million debt, his plans for Fyre 2.0, and going the “extra mile” for Evian water Continue read…"
     },
     {
-      "id": "6aebbe501855154e00478f085a4021bceeb025e1",
-      "title": "Trentemøller",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/trentemoller-disco/",
-      "published": "2026-12-15T09:37:58.000Z",
-      "publishedTs": 1797327478000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Trentemoller-disco.jpg",
-      "excerpt": "Los veinte años que en 2026 ha cumplido su disco debut, “The Last Resort” (06), no han sido óbice para... La entrada Trentemøller se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "90a95dd22f93827860e4ce538ef5a35c24608d34",
       "title": "Two dead and three hospitalised after attending Australian hardstyle festival",
       "link": "https://mixmag.net/read/two-dead-three-hospitalised-following-suspected-drug-overdoses-sydney-festival-epik-news",
@@ -188,20 +226,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drumsheds-final-shows.jpg?fit=cover&quality=82&width=660&s=PdOxLjXhBR3ftK8ksSu7wUFiZq3WYjh5_k_eFAGcGVE",
       "excerpt": "The events giant confirmed that this season will be its last, with one final event in January Continue reading..."
-    },
-    {
-      "id": "d3f4da808dad8d1782fe03b930ae33aece299761",
-      "title": "Precisamente",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/kiko-veneno-precisamente/",
-      "published": "2026-12-14T10:27:10.000Z",
-      "publishedTs": 1797244030000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/kiko-veneno-precisamente.jpg",
-      "excerpt": "A Kiko Veneno siempre le ha sentado bien esa alegría un poco insolente de quien conoce todos los charcos, pero... La entrada Precisamente se publicó primero en MondoSonoro ."
     },
     {
       "id": "83d69762a6e322c9a0951619a868abb3f3da5416",
@@ -548,7 +572,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=a1eaqn4ZTFbHXk-4kBnINyJKv9k63NOKimJZNLh1cVg",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     },
     {
@@ -644,7 +668,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
+      "image": "",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -680,7 +704,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
@@ -980,7 +1004,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/isla-functions.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Zi8CQQLymvzCIZcGDmqHRInSTDOQ_aVtMbw6TEgtNHA",
+      "image": "",
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
@@ -1004,7 +1028,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1102,30 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/spotify-credit-Pew-Nguyen.jpg?fit=cover&quality=82&width=660&s=fBfhZDuxBB30pLX4Fk2SfiTjO9_92m7q4MUqCtDLrg8",
       "excerpt": "The streaming giant continues to allow the use of AI on its platform however, as it prepares to launch an AI remix service in 2027 Continue reading..."
-    },
-    {
-      "id": "46fcee43f6b83966ad5d2302cd482749f00e2a39",
-      "title": "Grime stars unite for The AA Charitable Trust’s new seatbelt awareness campaign",
-      "link": "https://mixmag.net/read/grime-uk-rap-stars-unite-aa-seatbelt-awareness-news",
-      "published": "2026-11-19T13:30:00.000Z",
-      "publishedTs": 1795095000000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/The-AA-pic-sz.jpg?fit=cover&quality=82&width=660&s=za8WuxPIeXglQ2i1VWdG2Ac7Wzff4gVxWMXmTCGh2ts",
-      "excerpt": "Tay Made, CSAY and Paul Stephan have created a new track, &#039;Clickbait&#039;, which encourages young drivers to &quot;click in&quot; Continue reading..."
-    },
-    {
-      "id": "b655f3a1a31790e6140759ed3eed8f49f6d8b485",
-      "title": "Far out: Way Out West brings superstars and spectacle to Gothenburg",
-      "link": "https://mixmag.net/feature/way-out-west-festival-gothenburg-sweden-the-xx-fcukers-gorillaz-moby",
-      "published": "2026-11-19T10:00:00.000Z",
-      "publishedTs": 1795082400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Way-Out-West_2026-09-29-153214_ggin.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=VDyvaY5qw1w2I_ydJe6G-gp3u3FuPna4TCHLDbAK04E",
-      "excerpt": "With a line-up rivalling some of Europe&#039;s biggest festivals with a comparatively intimate capacity, Way Out West&#039;s 18th edition served up a unique experience affirming the festival&#039;s quirky reputation, Megan Townsend expla…"
     }
   ]
 }
