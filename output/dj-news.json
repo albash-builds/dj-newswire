@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:59:58.991Z",
+  "generatedAt": "2026-12-22T17:55:44.376Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,84 @@
     }
   ],
   "items": [
+    {
+      "id": "82700eb358ed0ded24855512f43abe768bb380f9",
+      "title": "Sadiq Khan introduces new London-wide nightlife licensing policy",
+      "link": "https://mixmag.net/read/sadiq-khan-introduces-new-london-wide-nightlife-licensing-policy-news",
+      "published": "2026-12-22T14:23:00.000Z",
+      "publishedTs": 1797949380000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/sadiqfab.jpg?fit=cover&quality=82&width=660&s=Rym-MxMuVRBRfeBGegbmjKQDWas6hD4VNUo2bAGArR0",
+      "excerpt": "All councils will now follow the same strategic guidelines around nightlife as set by London City Hall Continue reading..."
+    },
+    {
+      "id": "175ba84c4634a7429ffae5b75f79bfb7f6f7105f",
+      "title": "Beloved Montreal nightclub Apt. 200 to close at the end of 2026",
+      "link": "https://mixmag.net/read/beloved-montreal-nightclub-apt-200-close-end-2026-news",
+      "published": "2026-12-22T12:30:00.000Z",
+      "publishedTs": 1797942600000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/apt-200-montreal.jpg?fit=cover&quality=82&width=660&s=u4hZIwGcD4pus0rn4ryUyNOvJ-8dIqFytWpOZHtIOng",
+      "excerpt": "The venue will shut up shop after 13 years on December 31, citing operational changes Continue reading..."
+    },
+    {
+      "id": "3876a9da0823cb30a3dc5c9935caa350fbd15828",
+      "title": "Pareidolies",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/pareidolies/",
+      "published": "2026-12-22T12:19:13.000Z",
+      "publishedTs": 1797941953000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Orchestra-Fireluche-Pareidolies.jpg",
+      "excerpt": "Esta inusual macro-banda, procedente de un pequeño pueblo de Girona (La Cellera del Ter), nació en 2002 para ofrecer un... La entrada Pareidolies se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "1332b59753d825fc0a3a12480ec44f2812b47e2f",
+      "title": "¥£ v¥agg¥o",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/%c2%a5-v%c2%a5agg%c2%a5o-bobo-malamore/",
+      "published": "2026-12-22T11:44:56.000Z",
+      "publishedTs": 1797939896000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/BoboCicloCD.jpg",
+      "excerpt": "Bobo.malamore es uno de esos nombres que demanda coger el subrayador más fosforito que exista para señalarlo como una de... La entrada ¥£ v¥agg¥o se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "86fd1a82ed005716c851fa14285a9275a157d021",
+      "title": "No vesteixo dol",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/al-v-no-vesteixo-dol/",
+      "published": "2026-12-22T11:43:51.000Z",
+      "publishedTs": 1797939831000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Al-V-No-vesteixo-dol.jpg",
+      "excerpt": "Si el remedio al bloqueo político, en respuesta a la obsolescencia del bipartidismo de mayorías absolutas, es el entendimiento entre... La entrada No vesteixo dol se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "8c272ee9d1356ee070593c3beeb920b550095115",
+      "title": "Investigation launched after The Chainsmokers hit by drone during festival set",
+      "link": "https://mixmag.net/read/investigation-launched-after-chainsmokers-hit-by-drone-during-festival-set-india-news",
+      "published": "2026-12-22T11:00:00.000Z",
+      "publishedTs": 1797937200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/drone-chainsmokers.jpg?fit=cover&quality=82&width=660&s=hB7cVZjx-0ybLHs3xhWxnuLd_ghSb3HteMtvuAmKxOk",
+      "excerpt": "Indian Sneaker Festival has apologised for the unusual incident, saying that the drone was “unauthorised” Continue reading..."
+    },
     {
       "id": "d6592f26be193a3a394170aa490e93287dd235ae",
       "title": "New music on our radar this week: Fred again.., Clara!, DJ Slugo",
@@ -172,48 +250,6 @@
       ],
       "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/TNT-Directo-a-Nadsat-disco.jpg",
       "excerpt": "Con la edición en vinilo de este directo de los míticos TNT, el sello discográfico catalán Kasba ya ha hecho... La entrada Directo a Nadsat se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "87b6408836169ea0ddfa23bb1e33e935db9a1ce0",
-      "title": "Noche de Pánico",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/nuevos-vicios-noche-de-panico/",
-      "published": "2026-12-16T07:44:37.000Z",
-      "publishedTs": 1797407077000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/nuevos-vicios-noche-de-panico.jpg",
-      "excerpt": "Resulta especialmente curioso que una banda apueste por una identidad sonora tan marcada desde su primer larga duración. No es... La entrada Noche de Pánico se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "1cfe16c3c9924ba64e5be3b003131af9a5d68282",
-      "title": "Volume V",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/down-volume-v/",
-      "published": "2026-12-16T07:26:25.000Z",
-      "publishedTs": 1797405985000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Down-Volume-V.jpg",
-      "excerpt": "Los discos de regreso suelen ser eventos permeables a energías de todo tipo. Por supuesto que en casos como el... La entrada Volume V se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "1853e677e1be4c4260a28298872800f78a7475b6",
-      "title": "Cocoon",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/morphine-cocoon/",
-      "published": "2026-12-15T16:21:29.000Z",
-      "publishedTs": 1797351689000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Morphine-Cocoon.jpg",
-      "excerpt": "A Morphine no le quedó otra que desaparecer cuando inmediatamente lo hizo su líder, el inigualable Mark Sandman. Tan único... La entrada Cocoon se publicó primero en MondoSonoro ."
     },
     {
       "id": "6b6eeb586bb99e2a12e33cc2128f02c45a03e517",
@@ -392,7 +428,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_salute2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=poIFyv4gas75RM3QmYzdbYyhWuteZdCesFTa9dCNX9Q",
+      "image": "",
       "excerpt": "From infinite passion and beyond, salute delivers a hypnotic house voyage for this edition of The Mix, and speaks to Megan Townsend about club crowd philosophies, optimism for the US house music renaissance and getting plaudits from Mado…"
     },
     {
@@ -452,7 +488,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+      "image": "",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -1052,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1090,42 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/round-ups-pic-111.png?fit=cover&quality=82&width=660&s=TX1Mo1TSz-7-Yq_-YXVMCPHNHutSVIwiRSxMbu74_e8",
       "excerpt": "All the biggest releases on our radar Continue reading..."
-    },
-    {
-      "id": "0c3c995dd319ffd4f3cccff693fa7920b845391e",
-      "title": "Festival line-ups you might have missed: Bonanza, Boardmasters, Lightning In A Bottle",
-      "link": "https://mixmag.net/read/festival-line-ups-you-might-have-missed-bonanza-boardmasters-lightning-in-a-bottle-news",
-      "published": "2026-11-21T10:00:00.000Z",
-      "publishedTs": 1795255200000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Lightning-in-a-bottle.png?fit=cover&quality=82&width=660&s=O0mxbfLb74042WELo2PTZ_Fu2nq8ajwIkyFzWYYvK5I",
-      "excerpt": "Rounding up festival news from across the dance and electronic world Continue reading..."
-    },
-    {
-      "id": "dc5efe7163a4638fdcf0da8921600756d89f7112",
-      "title": "Sophia Stel is writing her way through the emotional whiplash of life changes",
-      "link": "https://mixmag.net/feature/sophia-stel-interview-the-greatest-album-of-all-time",
-      "published": "2026-11-20T19:12:00.000Z",
-      "publishedTs": 1795201920000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "Life hasn’t been the same for Canadian singer-songwriter and producer Sophia Stel since her rapid come-up. On her debut LP, ‘the greatest album of all time’, she tells the tale of her rise and the complexities that have come with it Cont…"
-    },
-    {
-      "id": "442298e65ee53fc1cad0760d644f5612961eb70d",
-      "title": "New book charts the history and impact of the UK's hard house scene",
-      "link": "https://mixmag.net/read/new-book-to-chart-history-of-hard-house-in-the-uk-news",
-      "published": "2026-11-20T17:53:00.000Z",
-      "publishedTs": 1795197180000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/ravers.png?fit=cover&quality=82&width=660&s=Y5gjCmWF-9fvg8OH0gFVu2e4YlDYr1H__2B_TUO_EBs",
-      "excerpt": "Author Ed Jenkins traces the mid-&#039;90s rave origins of the sound through to its influence on modern-day artists Continue reading..."
     }
   ]
 }
