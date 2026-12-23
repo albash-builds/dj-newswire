@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:11:12.799Z",
+  "generatedAt": "2026-12-23T18:41:38.920Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,54 @@
     }
   ],
   "items": [
+    {
+      "id": "fa19ec30cc6ded314617564cc76aa7731dce7419",
+      "title": "Man dies after going missing leaving Pacha New York, formerly Brooklyn Mirage",
+      "link": "https://mixmag.net/read/man-reported-missing-after-leaving-pacha-new-york-formerly-brooklyn-mirage-news",
+      "published": "2026-12-23T13:00:00.000Z",
+      "publishedTs": 1798030800000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/pacha-ny-brooklyn.jpg?fit=cover&quality=82&width=660&s=62ig66mqf8z-wFepD8yvgPlwjT8FdBtU4O_sYHfXfLs",
+      "excerpt": "His disappearance sparked further fears around the safety of the nearby area where two clubgoers were previously found dead after disappearing Continue reading..."
+    },
+    {
+      "id": "c6cadc4579635240069213147e4bc039bc4ec5a6",
+      "title": "The Best DJ Mixes Of The Year 2026",
+      "link": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
+      "published": "2026-12-23T12:30:00.000Z",
+      "publishedTs": 1798029000000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DECEMBER_Best_Of_Mixes3.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=UwZqfjGT8eim1doGPkqtvE1gID1Hkgp2kyCn4FX19Bs",
+      "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
+    },
+    {
+      "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
+      "title": "The Best Albums, EPs And Mixtapes Of The Year 2026",
+      "link": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
+      "published": "2026-12-23T12:20:00.000Z",
+      "publishedTs": 1798028400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DECEMBER_Best_Of_Albums3.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=rnNLpYJRk3W2rkL_t1lGzwuDvcSU3ZvNU3wH7AJHEQI",
+      "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
+    },
+    {
+      "id": "914251cb9c2062448849623f5b62978dfe5aebed",
+      "title": "The Best Tracks Of The Year 2026",
+      "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
+      "published": "2026-12-23T12:00:00.000Z",
+      "publishedTs": 1798027200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/DECEMBER_Best_Of_Tracks3.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=QaytZaU24A2n2cWt71SsbIM7ym-uVuj5k-bZg7sV8D4",
+      "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
+    },
     {
       "id": "898128c8cb3fe6f22c4acda041a24addbebda3b6",
       "title": "Anything can happen in the next half hour",
@@ -500,7 +548,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -636,18 +684,6 @@
       "excerpt": "OFF LABEL is free-to-use, with the hopes of giving &quot;writers, performers, producers and everyone in between&quot; help with manoeuvring the music industry Continue reading..."
     },
     {
-      "id": "c6cadc4579635240069213147e4bc039bc4ec5a6",
-      "title": "The Best DJ Mixes Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dj-mixes-dance-electronic-club-radio-stream-2026",
-      "published": "2026-12-03T15:00:00.000Z",
-      "publishedTs": 1796310000000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
-    },
-    {
       "id": "d0de12984c90aa72a583a7307387f50d41d83fc9",
       "title": "Mixmag's 2026 gift guide for dance music lovers",
       "link": "https://mixmag.net/feature/mixmags-2026-gift-guide-for-dance-music-lovers",
@@ -696,18 +732,6 @@
       "excerpt": "The decision comes following police intervention at a recent event left attendees “frightened, hurt and humiliated”, according to Horst Continue reading..."
     },
     {
-      "id": "327084eb9f4d0e1e2a098b360c7a4a8e9ad0f4bd",
-      "title": "The Best Albums, EPs And Mixtapes Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dance-electronic-rap-albums-eps-mixtapes-2026",
-      "published": "2026-12-03T00:30:00.000Z",
-      "publishedTs": 1796257800000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "",
-      "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
-    },
-    {
       "id": "42cbf8b5bf7822e09e9f76ffd58a3bdaa5fcf8fc",
       "title": "The Mix 133: DNGDNGDNG",
       "link": "https://mixmag.net/feature/the-mix-133-dngdngdng-peru-vestigio-album-cumbia-experimental-club",
@@ -716,7 +740,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -766,18 +790,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/kvinsky-collection.jpg?fit=cover&quality=82&width=660&s=1jqN1epohcihJn-oSS8FD_iEYiQkAbsdsWLo7OSY54A",
       "excerpt": "The collection features platinum records, synths, film memorabilia, toys, vinyl and much more Continue reading..."
-    },
-    {
-      "id": "914251cb9c2062448849623f5b62978dfe5aebed",
-      "title": "The Best Tracks Of The Year 2026 So Far",
-      "link": "https://mixmag.net/feature/best-dance-electronic-club-tracks-2026",
-      "published": "2026-12-02T00:30:00.000Z",
-      "publishedTs": 1796171400000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Tracks2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=-e9kVgmlEj9ZEy6-hBqOKH16rDFg6mCw_qge7nZ-Bvc",
-      "excerpt": "Mixmag&#039;s guide to the best tracks of the year 2026 Continue reading..."
     },
     {
       "id": "c82d8273289a3961bf67a00b961b9b6ceaec2c1f",
@@ -980,7 +992,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -1040,7 +1052,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1100,7 +1112,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1114,18 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Kennt-Jammin.jpg?fit=cover&quality=82&width=660&s=Pwh1x1bXvGeCiLFlyVCzyaSM11pK6BFyNYeeI3jZa1A",
       "excerpt": "Fellow Hot Mix 5 member Farley &quot;Jackmaster&quot; Funk has paid tribute to his &quot;greatest musical mentor&quot; Continue reading..."
-    },
-    {
-      "id": "ced9c49a0fcdd69ecef70a89e02af6be15ddcd32",
-      "title": "Don Toliver show in Manchester evacuated after \"unknown substance\" released into crowd",
-      "link": "https://mixmag.net/read/don-toliver-co-op-live-show-manchester-evacuated-unknown-subs-news",
-      "published": "2026-11-23T12:41:00.000Z",
-      "publishedTs": 1795437660000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Co-op.jpg?fit=cover&quality=82&width=660&s=0i3QmJWMYWS9sOlUvRYXEXZQGQLTErM19NHXHHNm2Ik",
-      "excerpt": "Greater Manchester Police evacuated 12,000 attendees from Co-op Live in a &quot;a major incident&quot; on Sunday evening, though no major injuries were reported Continue reading..."
     }
   ]
 }
