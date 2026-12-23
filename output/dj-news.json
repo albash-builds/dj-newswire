@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:05:41.159Z",
+  "generatedAt": "2026-12-23T11:11:12.799Z",
   "total": 90,
   "sources": [
     {
@@ -28,6 +28,32 @@
   ],
   "items": [
     {
+      "id": "898128c8cb3fe6f22c4acda041a24addbebda3b6",
+      "title": "Anything can happen in the next half hour",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/monday-potions-anything-can-happen-in-the-next-half-hour/",
+      "published": "2026-12-23T10:51:38.000Z",
+      "publishedTs": 1798023098000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Monday-potions.jpg",
+      "excerpt": "Los bilbaínos Monday Potions nos presentan este trabajo de 10 canciones con el que se consolidan como una de las... La entrada Anything can happen in the next half hour se publicó primero en MondoSonoro ."
+    },
+    {
+      "id": "1de48752b71bea1b6ae11f84cdb84b32fcb5ab86",
+      "title": "Tashkent's Sublimation Festival will make you fall in love with music all over again",
+      "link": "https://mixmag.net/feature/sublimation-festival-tashkent-uzbekistan-central-asia-electronic-music",
+      "published": "2026-12-23T09:00:00.000Z",
+      "publishedTs": 1798016400000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Sublimation-Lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=shbh1hQ2XY-3tBFai_fI8CYKeFgl7zflssiGdfb31d4",
+      "excerpt": "The festival&#039;s third edition brought together an eclectic range of Uzbekistani and International sounds to create an idyllic atmosphere for true music lovers Continue reading..."
+    },
+    {
       "id": "82700eb358ed0ded24855512f43abe768bb380f9",
       "title": "Sadiq Khan introduces new London-wide nightlife licensing policy",
       "link": "https://mixmag.net/read/sadiq-khan-introduces-new-london-wide-nightlife-licensing-policy-news",
@@ -48,7 +74,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/apt-200-montreal.jpg?fit=cover&quality=82&width=660&s=u4hZIwGcD4pus0rn4ryUyNOvJ-8dIqFytWpOZHtIOng",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/apt-200-montreal-closing.jpg?fit=cover&quality=82&width=660&s=9o403kNVNR3VwZrjAq3SBPvhWdPr9HO4TbwEfhkMw6s",
       "excerpt": "The venue will shut up shop after 13 years on December 31, citing operational changes Continue reading..."
     },
     {
@@ -236,20 +262,6 @@
       ],
       "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Ezezez.jpg",
       "excerpt": "Hay grupos que se acomodan en cuanto dan con la tecla y otros que, por puro nervio o por miedo... La entrada Burubero se publicó primero en MondoSonoro ."
-    },
-    {
-      "id": "79d03fa6d5d24eb44ad10e87ab474ffd04c555f0",
-      "title": "Directo a Nadsat",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/tnt-directo-a-nadsat/",
-      "published": "2026-12-16T10:18:47.000Z",
-      "publishedTs": 1797416327000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/TNT-Directo-a-Nadsat-disco.jpg",
-      "excerpt": "Con la edición en vinilo de este directo de los míticos TNT, el sello discográfico catalán Kasba ya ha hecho... La entrada Directo a Nadsat se publicó primero en MondoSonoro ."
     },
     {
       "id": "6b6eeb586bb99e2a12e33cc2128f02c45a03e517",
@@ -632,7 +644,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Mixes2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=a1eaqn4ZTFbHXk-4kBnINyJKv9k63NOKimJZNLh1cVg",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best DJ mixes of 2026 Continue reading..."
     },
     {
@@ -644,7 +656,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -692,7 +704,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/NOVEMBER_Best_Of_Albums2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=T683JWUy6VyEq6EYVcQ4oenjgZglhL7WcXkYeyb6cAg",
+      "image": "",
       "excerpt": "Mixmag&#039;s guide to the best albums, EPs and mixtapes of 2026 Continue reading..."
     },
     {
@@ -704,7 +716,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
+      "image": "",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -728,7 +740,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -1028,7 +1040,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1088,7 +1100,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
+      "image": "",
       "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
     },
     {
@@ -1114,18 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Co-op.jpg?fit=cover&quality=82&width=660&s=0i3QmJWMYWS9sOlUvRYXEXZQGQLTErM19NHXHHNm2Ik",
       "excerpt": "Greater Manchester Police evacuated 12,000 attendees from Co-op Live in a &quot;a major incident&quot; on Sunday evening, though no major injuries were reported Continue reading..."
-    },
-    {
-      "id": "be403533d9866181324cf305cecdc5e2e6a67d08",
-      "title": "New music on our radar this week: DJ Gigola, Skin on Skin, Hamdi",
-      "link": "https://mixmag.net/read/new-music-on-our-radar-this-week-9-news",
-      "published": "2026-11-22T10:00:00.000Z",
-      "publishedTs": 1795341600000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/round-ups-pic-111.png?fit=cover&quality=82&width=660&s=TX1Mo1TSz-7-Yq_-YXVMCPHNHutSVIwiRSxMbu74_e8",
-      "excerpt": "All the biggest releases on our radar Continue reading..."
     }
   ]
 }
