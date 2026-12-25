@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:46:15.988Z",
+  "generatedAt": "2026-12-25T11:56:48.037Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,20 @@
     }
   ],
   "items": [
+    {
+      "id": "ceab11c0123324360eee0159e261ba2bccf86ec3",
+      "title": "1.34",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/1-34-gauze/",
+      "published": "2026-12-25T07:45:13.000Z",
+      "publishedTs": 1798184713000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/GauzeCD.jpg",
+      "excerpt": "Gaüze empezaron a componer las canciones de su debut a distancia. Una distancia considerable. Tanto como un océano, literalmente. Pero... La entrada 1.34 se publicó primero en MondoSonoro ."
+    },
     {
       "id": "fa19ec30cc6ded314617564cc76aa7731dce7419",
       "title": "Man dies after going missing leaving Pacha New York, formerly Brooklyn Mirage",
@@ -298,20 +312,6 @@
       "excerpt": "Nacido en 1982 en Donibane Lohitzune (Lapurdi), Tristtan Mourguy publicó su primer disco (“Trobador”) en 2015. De aquellos comienzos folkies... La entrada Haztamuka se publicó primero en MondoSonoro ."
     },
     {
-      "id": "b97bb20ccf52bb4b80d05e7cc8f253b519ca5059",
-      "title": "Burubero",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/ezezez-disco-burubero/",
-      "published": "2026-12-16T16:44:16.000Z",
-      "publishedTs": 1797439456000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/Ezezez.jpg",
-      "excerpt": "Hay grupos que se acomodan en cuanto dan con la tecla y otros que, por puro nervio o por miedo... La entrada Burubero se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "6b6eeb586bb99e2a12e33cc2128f02c45a03e517",
       "title": "Fyre Festival’s Andy King on the 2027 comeback and the Evian water saga",
       "link": "https://mixmag.net/feature/fyre-festivals-andy-king-2027-comeback-evian-water-billy-mcfarland",
@@ -548,7 +548,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -692,7 +692,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -740,7 +740,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -764,7 +764,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Overmono-lead.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=U6ShAmvjhcvXxJr0D3VR1FZkpYmS0YMOV8bat_e630M",
       "excerpt": "From the viral Carly Rae Jepsen needle drop to creating an &quot;antidote to the chaos&quot; with the game&#039;s pause music, the Welsh duo take us through their work on the long-awaited GTA game Continue reading..."
     },
     {
@@ -992,7 +992,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -1052,7 +1052,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1088,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/isla-functions.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Zi8CQQLymvzCIZcGDmqHRInSTDOQ_aVtMbw6TEgtNHA",
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
