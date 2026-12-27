@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T08:14:37.413Z",
+  "generatedAt": "2026-12-27T15:52:18.447Z",
   "total": 90,
   "sources": [
     {
@@ -23,10 +23,34 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
+      "error": "fetch failed"
     }
   ],
   "items": [
+    {
+      "id": "747c84095a552e94ddc8f0f7141e69b25999ad26",
+      "title": "An oral history of Movement Detroit",
+      "link": "https://mixmag.net/feature/movement-detroit-oral-history-music-festival-techno-interview-paxahau",
+      "published": "2026-12-27T12:40:00.000Z",
+      "publishedTs": 1798375200000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/CROWD_MOVEMENTSTAGE_MVMT24_KL_20240525-1256-2-copy.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=k_Xy62O-_NskV-iDvrBrNoWZuY2Fpr3i4x0s0dmb4os",
+      "excerpt": "Two decades after independent promoter Paxahau took over Detroit’s flagship techno festival, the people who started, saved, and shaped the festival look back on two decades of “Techno Christmas” Continue reading..."
+    },
+    {
+      "id": "c8ab2222a623fa13a9f3628b86484cfbb9a26b80",
+      "title": "Jill Scott has made her raw, confrontational return",
+      "link": "https://mixmag.net/feature/jill-scott-interview-to-whom-this-may-concern",
+      "published": "2026-12-27T10:00:00.000Z",
+      "publishedTs": 1798365600000,
+      "sourceId": "mixmag",
+      "sourceName": "Mixmag",
+      "categories": [],
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Miss-Jill-Scott-Kennedi-Carter.jpeg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pgSrsi2WxglJJZ3jKjiCG3G8R_913IJf1v0qgkYfoZ8",
+      "excerpt": "Jill Scott has declared her new era a &quot;personal revolution&quot; — and she doesn&#039;t expect you to get it right away Continue reading..."
+    },
     {
       "id": "ceab11c0123324360eee0159e261ba2bccf86ec3",
       "title": "1.34",
@@ -548,7 +572,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
+      "image": "",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -644,7 +668,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/WOLF-8-by-Alejandro-Santos.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=ycRxKfLU6bmVORgODgg8IuFXsUwQZUhUyVhDqArthmI",
+      "image": "",
       "excerpt": "The pioneering label&#039;s founder. real name Charlie Juárez, marks 15 years with reflections on pivotal records from Infinite Machine&#039;s catalogue Continue reading..."
     },
     {
@@ -692,7 +716,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
+      "image": "",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -1052,7 +1076,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
@@ -1102,30 +1126,6 @@
       "categories": [],
       "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Delano-Smith_2026-11-23-165742_ltiq.jpg?fit=cover&quality=82&width=660&s=lDAgW8FO704IR3OaBsm8A8PqIfjYXLoWM4PlTKNLBQs",
       "excerpt": "Born in Chicago and raised in Detroit, Smith was a foundational figure in the Motor City underground scene alongside contemporaries Juan Atkins, Kevin Saunderson and Jeff Mills Continue reading..."
-    },
-    {
-      "id": "f0dd773aa992093b2f615d047b7d2e13ac513802",
-      "title": "Josh Baker headlines Aston Martin F1's I / AM event at the Las Vegas Grand Prix",
-      "link": "https://mixmag.net/feature/josh-baker-headlines-aston-martins-i-am-party-at-the-las-vegas-grand-prix",
-      "published": "2026-11-23T16:40:00.000Z",
-      "publishedTs": 1795452000000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Josh-Baker_2026-11-20-151642_bylq.png?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=GyW5-MQxc8gG5l3YOFYPRq7iX4SFcyKXr98zaDwB8iI",
-      "excerpt": "Bringing Formula 1 and dance music communities together, the rooftop event kicked off Vegas F1 week with unexpected style Continue reading..."
-    },
-    {
-      "id": "99b508342694f8bf0f518cd95e0e953a23690f48",
-      "title": "Chicago house pioneer and Hot Mix 5 member Kenny 'Jammin' Jason has died",
-      "link": "https://mixmag.net/read/chicago-house-pioneer-and-hot-mix-5-member-kenny-jammin-jason-has-died-news",
-      "published": "2026-11-23T16:00:00.000Z",
-      "publishedTs": 1795449600000,
-      "sourceId": "mixmag",
-      "sourceName": "Mixmag",
-      "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Kennt-Jammin.jpg?fit=cover&quality=82&width=660&s=Pwh1x1bXvGeCiLFlyVCzyaSM11pK6BFyNYeeI3jZa1A",
-      "excerpt": "Fellow Hot Mix 5 member Farley &quot;Jackmaster&quot; Funk has paid tribute to his &quot;greatest musical mentor&quot; Continue reading..."
     }
   ]
 }
