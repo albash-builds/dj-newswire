@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:36:11.073Z",
+  "generatedAt": "2026-12-28T07:44:41.131Z",
   "total": 90,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "fetch failed"
+      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
     }
   ],
   "items": [
@@ -344,7 +344,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/andy-king-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=cMkNVPp9PaHgtXK4refzFQeDtIJv7-wGziGk5So3LeM",
+      "image": "",
       "excerpt": "Now taking over the reins to bring Fyre Festival back after a decade in 2027, event producer Andy King talks to us about Billy McFarland’s $30 million debt, his plans for Fyre 2.0, and going the “extra mile” for Evian water Continue read…"
     },
     {
@@ -392,7 +392,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/foot-locker-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=1Fp2DJic_mku21HtcB_gKqoDQwBsHuY74e2w_aK9fJ0",
+      "image": "",
       "excerpt": "To mark the launch of the new Tn Glasgow treads, we go inside the free club night that brought hometown heroes together in a celebration of the city Continue reading..."
     },
     {
@@ -428,7 +428,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/TECH-MM26-WEB-002.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Ks_sgikScMbmiGbIL8KUXePXCmRWI8Y4S8dFvVfOVRY",
+      "image": "",
       "excerpt": "A selective snapshot of 2026 through electronic music software and hardware Continue reading..."
     },
     {
@@ -464,7 +464,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-To-Watch-in-2027.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=N2tqmLW6tatraNquGUcmMHpfGCff1sfueDiybZncMao",
+      "image": "",
       "excerpt": "Big things coming soon Continue reading..."
     },
     {
@@ -512,7 +512,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_salute2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=poIFyv4gas75RM3QmYzdbYyhWuteZdCesFTa9dCNX9Q",
+      "image": "",
       "excerpt": "From infinite passion and beyond, salute delivers a hypnotic house voyage for this edition of The Mix, and speaks to Megan Townsend about club crowd philosophies, optimism for the US house music renaissance and getting plaudits from Mado…"
     },
     {
@@ -716,7 +716,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
+      "image": "",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -1112,7 +1112,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/isla-functions.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=Zi8CQQLymvzCIZcGDmqHRInSTDOQ_aVtMbw6TEgtNHA",
+      "image": "",
       "excerpt": "While reggaeton artists dominate concert stadiums globally, the genre&#039;s birthplace withstands red tape and bureaucracy. Mithun Sundaresan speaks to the founder of San Juan club night ISLA DEL TERROR about cutting that tape, and crea…"
     },
     {
