@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:06:39.683Z",
+  "generatedAt": "2026-12-30T07:38:02.908Z",
   "total": 90,
   "sources": [
     {
@@ -27,6 +27,20 @@
     }
   ],
   "items": [
+    {
+      "id": "160aad0b3a0343116ee973a320944dcd4b2afefd",
+      "title": "La ola nocturna: Experimental Songs and Deviant Pop From The 80’s",
+      "link": "https://www.mondosonoro.com/criticas/discos-musica/la-ola-nocturna/",
+      "published": "2026-12-30T07:27:44.000Z",
+      "publishedTs": 1798615664000,
+      "sourceId": "mondosonoro",
+      "sourceName": "MondoSonoro",
+      "categories": [
+        "Discos"
+      ],
+      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/La-ola-nocturna.jpg",
+      "excerpt": "Los sonidos alternativos de los ochenta siguen teniendo un impacto profundo sobre nuestra escena. Por distintas razones, artistas jóvenes y... La entrada La ola nocturna: Experimental Songs and Deviant Pop From The 80’s se publicó primer…"
+    },
     {
       "id": "4edb3be98a0e9b020041fd9f9213cd98b4d05b40",
       "title": "Pedro Sampaio is bringing Brazilian chaos to the world",
@@ -334,20 +348,6 @@
       "excerpt": "Klubnacht ID has gathered over 5,000 tracks played at the Berlin nightclub Continue reading..."
     },
     {
-      "id": "e008d7f6d10b566ca926d34fa5d51ea34eb3aa4d",
-      "title": "Lapsus",
-      "link": "https://www.mondosonoro.com/criticas/discos-musica/ultraligera-lapsus/",
-      "published": "2026-12-17T11:59:02.000Z",
-      "publishedTs": 1797508742000,
-      "sourceId": "mondosonoro",
-      "sourceName": "MondoSonoro",
-      "categories": [
-        "Discos"
-      ],
-      "image": "https://www.mondosonoro.com/wp-content/uploads/2026/12/ultraligera-lapsus.jpg",
-      "excerpt": "Tras llamar la atención con su primer EP, “Europa” (2021), Ultraligera consiguieron atraer sobre sí todos los focos con su... La entrada Lapsus se publicó primero en MondoSonoro ."
-    },
-    {
       "id": "6b6eeb586bb99e2a12e33cc2128f02c45a03e517",
       "title": "Fyre Festival’s Andy King on the 2027 comeback and the Evian water saga",
       "link": "https://mixmag.net/feature/fyre-festivals-andy-king-2027-comeback-evian-water-billy-mcfarland",
@@ -404,7 +404,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/foot-locker-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=1Fp2DJic_mku21HtcB_gKqoDQwBsHuY74e2w_aK9fJ0",
       "excerpt": "To mark the launch of the new Tn Glasgow treads, we go inside the free club night that brought hometown heroes together in a celebration of the city Continue reading..."
     },
     {
@@ -476,7 +476,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-To-Watch-in-2027.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=N2tqmLW6tatraNquGUcmMHpfGCff1sfueDiybZncMao",
+      "image": "",
       "excerpt": "Big things coming soon Continue reading..."
     },
     {
@@ -524,7 +524,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_salute2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=poIFyv4gas75RM3QmYzdbYyhWuteZdCesFTa9dCNX9Q",
       "excerpt": "From infinite passion and beyond, salute delivers a hypnotic house voyage for this edition of The Mix, and speaks to Megan Townsend about club crowd philosophies, optimism for the US house music renaissance and getting plaudits from Mado…"
     },
     {
@@ -584,7 +584,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-Who-Defined-The-Year-2026-In-Dance-Music.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=PF6HOmXEXdhlFsSAVUyUE9b7pTMfdlswU2jWMl5LVAc",
       "excerpt": "The producers, live acts, bands, and, of course, DJs who defined the year in dance music Continue reading..."
     },
     {
@@ -728,7 +728,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/MM_GG_WEB_003.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=KqZC_6-MQY8j8Slai_pCs1XGbPo-nTpN2HTDDL5518Y",
       "excerpt": "Here are all the ideas you need this Christmas for the raver in your life Continue reading..."
     },
     {
@@ -980,7 +980,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/hi-ibiza-2026.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=gG0I-xRoFCxzlpQzqGOLDVOscOCV2WTMie3WSLhe4dw",
       "excerpt": "An analysis of more than 375 club nights between May and October reveals that these are the most-spun tunes at some of the White Isle’s beloved clubs Continue reading..."
     },
     {
@@ -1028,7 +1028,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_GYRO2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=pGC2PbqmkRZ5ktC2qBDnMDzIoiVQkflIoAhOtvmYdDU",
       "excerpt": "The Hong Kong-born, Netherlands-based artist gets into the flow with this 90-minute mix traversing oddball bass to experimental breaks, and speaks to Finn Cliff Hodges about their debut album &#039;Great Jobs&#039; Continue reading..."
     },
     {
@@ -1088,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
+      "image": "",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
