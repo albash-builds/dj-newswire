@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:38:02.908Z",
+  "generatedAt": "2026-12-30T15:47:09.063Z",
   "total": 90,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "sourceId": "decoded",
       "sourceName": "Decoded magazine",
       "url": "https://www.decodedmagazine.com/feed/",
-      "error": "fetch failed"
+      "error": "Unexpected close tag\nLine: 0\nColumn: 171\nChar: >"
     }
   ],
   "items": [
@@ -356,7 +356,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/andy-king-lead.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=cMkNVPp9PaHgtXK4refzFQeDtIJv7-wGziGk5So3LeM",
       "excerpt": "Now taking over the reins to bring Fyre Festival back after a decade in 2027, event producer Andy King talks to us about Billy McFarland’s $30 million debt, his plans for Fyre 2.0, and going the “extra mile” for Evian water Continue read…"
     },
     {
@@ -476,7 +476,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/Mixmags-Artists-To-Watch-in-2027.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=N2tqmLW6tatraNquGUcmMHpfGCff1sfueDiybZncMao",
       "excerpt": "Big things coming soon Continue reading..."
     },
     {
@@ -680,7 +680,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/WOLF-8-by-Alejandro-Santos.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=ycRxKfLU6bmVORgODgg8IuFXsUwQZUhUyVhDqArthmI",
       "excerpt": "The pioneering label&#039;s founder. real name Charlie Juárez, marks 15 years with reflections on pivotal records from Infinite Machine&#039;s catalogue Continue reading..."
     },
     {
@@ -776,7 +776,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/THE_MIX_DNG2.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=mxh_VwNtVm4M3IdcasvaVJ0CKzdvD5iWvOQKcs7CEPg",
       "excerpt": "Otherwise known as Dengue Dengue Dengue, the Peruvian experimental duo step into more club-focused territory on their debut album under the DNGDNGDNG moniker. They speak about that shift, and the Peruvian mythology, instruments and rhyth…"
     },
     {
@@ -1088,7 +1088,7 @@
       "sourceId": "mixmag",
       "sourceName": "Mixmag",
       "categories": [],
-      "image": "",
+      "image": "https://cdn.craft.cloud/0bfe5635-ac77-4d17-9f4e-811b54bed2f3/assets/images/UNS26_DAY8_FLUFF_MISC_261010_011158__SM_3296_fot_mmurawski.jpg?fit=cover&format=baseline-jpeg&quality=60&height=630&width=1200&s=qgtZ6GX3Si4cE0HtaZGxT4KJXSfUUardPO4G6iK9UVI",
       "excerpt": "Merging thought-provoking curation, unconventional venues and self-described “demented” ideas, Unsound Festival is an endlessly stimulating experience Continue reading..."
     },
     {
